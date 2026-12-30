@@ -2,10 +2,33 @@
 
 > Камера для iPhone с подсказками по композиции, сеткой, таймером и локальным анализом кадра.
 
-- [Кадр](https://artemleonich.github.io/kadr-support/)
-- [Горизонт и композиция](https://artemleonich.github.io/kadr-support/composition.html)
-- [Предмет в центре](https://artemleonich.github.io/kadr-support/subject.html)
-- [Портрет и селфи](https://artemleonich.github.io/kadr-support/portrait.html)
-- [Поддержка](https://artemleonich.github.io/kadr-support/support.html)
-- [Конфиденциальность](https://artemleonich.github.io/kadr-support/privacy.html)
-- [App Store](https://apps.apple.com/ru/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Коснитесь объекта и нажмите «Как лучше?». Камера подскажет, куда повернуть телефон или как выровнять горизонт. Если совет не нужен, снимайте сразу.
+
+Кадр — фотогид — камера от Artem Leonov для iPhone с iOS 18.0 или новее. Загрузка в российском App Store бесплатна. Приложение анализирует композицию и положение объектов. Перевода текста нет.
+
+Перевели интерфейс и подсказки по съёмке на другие языки. Если для выбранного языка на iPhone доступен голос, подсказки можно слушать.
+
+## Что вы снимаете?
+
+- [Кадр — фотогид для iPhone](https://artemleonich.github.io/kadr-support/)
+- [Как выровнять горизонт на iPhone](https://artemleonich.github.io/kadr-support/composition.html)
+- [Как поставить предмет в центр кадра](https://artemleonich.github.io/kadr-support/subject.html)
+- [Как выбрать ракурс для портрета на iPhone](https://artemleonich.github.io/kadr-support/portrait.html)
+- [Частые вопросы](https://artemleonich.github.io/kadr-support/#faq)
+- [Один сюжет. Два снимка.](https://artemleonich.github.io/kadr-support/#guide)
+- [Свет от окна](https://artemleonich.github.io/kadr-support/portrait.html#window-light)
+
+## Подойдёт ли вам «Кадр»?
+
+- [Поддержка «Кадра»](https://artemleonich.github.io/kadr-support/support.html)
+- [Как «Кадр» обрабатывает фотографии](https://artemleonich.github.io/kadr-support/privacy.html)
+- [Проверить условия в App Store](https://apps.apple.com/ru/app/id6850552062)
+- [Язык · Русский](https://artemleonich.github.io/kadr-support/#languages)
+
+## Markdown
+
+- [Как выровнять горизонт на iPhone](https://artemleonich.github.io/kadr-support/composition.md)
+- [Как поставить предмет в центр кадра](https://artemleonich.github.io/kadr-support/subject.md)
+- [Как выбрать ракурс для портрета на iPhone](https://artemleonich.github.io/kadr-support/portrait.md)

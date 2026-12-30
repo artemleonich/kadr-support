@@ -1,11 +1,34 @@
-# Kadr · Ghid foto
+# Kadr – Ghid de fotografie
 
 > Cameră pentru iPhone cu sfaturi de compoziție, grilă, temporizator și analiză a scenei pe dispozitiv.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/ro/)
-- [Îndreaptă orizontul](https://artemleonich.github.io/kadr-support/ro/composition.html)
-- [Suprapune punctul și cercul](https://artemleonich.github.io/kadr-support/ro/subject.html)
-- [Fă un portret sau un selfie](https://artemleonich.github.io/kadr-support/ro/portrait.html)
-- [Asistență](https://artemleonich.github.io/kadr-support/ro/support.html)
-- [Confidențialitate](https://artemleonich.github.io/kadr-support/ro/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Atinge subiectul, apoi pictograma becului pentru un sfat. Camera îți poate sugera în ce direcție să rotești telefonul sau cum să îndrepți orizontul. Fă fotografia când dorești.
+
+Kadr – Ghid de fotografie · Artem Leonov · iPhone · iOS 18.0+. Gratuit în App Store din Rusia. Aplicația analizează compoziția și poziția subiectului. Nu traduce texte.
+
+Interfața camerei și sfaturile foto sunt disponibile în mai multe limbi. Poți asculta sfaturile dacă pe iPhone există o voce pentru limba aleasă.
+
+## Ce fotografiezi?
+
+- [Kadr · Ghid foto pentru iPhone](https://artemleonich.github.io/kadr-support/ro/)
+- [Cum îndrepți orizontul pe iPhone](https://artemleonich.github.io/kadr-support/ro/composition.html)
+- [Cum așezi subiectul în centrul cadrului](https://artemleonich.github.io/kadr-support/ro/subject.html)
+- [Cum alegi unghiul pentru un portret pe iPhone](https://artemleonich.github.io/kadr-support/ro/portrait.html)
+- [Întrebări frecvente](https://artemleonich.github.io/kadr-support/ro/#faq)
+- [O scenă. Două fotografii.](https://artemleonich.github.io/kadr-support/ro/#guide)
+- [Lumina de la fereastră](https://artemleonich.github.io/kadr-support/ro/portrait.html#window-light)
+
+## Ți se potrivește Kadr?
+
+- [Kadr · Asistență](https://artemleonich.github.io/kadr-support/ro/support.html)
+- [Cum prelucrează Kadr fotografiile](https://artemleonich.github.io/kadr-support/ro/privacy.html)
+- [Vezi detaliile în App Store](https://apps.apple.com/app/id6850552062)
+- [Limbă · Română](https://artemleonich.github.io/kadr-support/ro/#languages)
+
+## Markdown
+
+- [Cum îndrepți orizontul pe iPhone](https://artemleonich.github.io/kadr-support/ro/composition.md)
+- [Cum așezi subiectul în centrul cadrului](https://artemleonich.github.io/kadr-support/ro/subject.md)
+- [Cum alegi unghiul pentru un portret pe iPhone](https://artemleonich.github.io/kadr-support/ro/portrait.md)

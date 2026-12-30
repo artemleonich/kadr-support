@@ -57,12 +57,11 @@
 <link href="https://artemleonich.github.io/kadr-support/ur-PK/" hreflang="ur-PK" rel="alternate"/>
 <link href="https://artemleonich.github.io/kadr-support/vi/" hreflang="vi" rel="alternate"/>
 <link href="https://artemleonich.github.io/kadr-support/en-US/" hreflang="x-default" rel="alternate"/>
-
 <link href="../assets/icon.png" rel="icon"/>
 <link href="../kadr.css" rel="stylesheet"/>
 <meta content="index,follow,max-image-preview:large" name="robots"/>
 <meta content="fi_FI" property="og:locale"/>
-<meta content="Kadr · Kuvausopas" property="og:site_name"/>
+<meta content="Kadr – Valokuvausopas" property="og:site_name"/>
 <meta content="Kadr · Kuvausopas · iPhonelle" property="og:title"/>
 <meta content="iPhone-kamera, jossa on sommitteluvinkit, ruudukko, ajastin ja näkymän analyysi laitteessa." property="og:description"/>
 <meta content="website" property="og:type"/>
@@ -90,7 +89,7 @@
       "@type": "MobileApplication",
       "@id": "https://artemleonich.github.io/kadr-support/fi/#app",
       "url": "https://artemleonich.github.io/kadr-support/fi/",
-      "name": "Kadr · Kuvausopas",
+      "name": "Kadr – Valokuvausopas",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "iOS 18.0+",
       "availableOnDevice": "iPhone",
@@ -100,10 +99,63 @@
       },
       "description": "iPhone-kamera, jossa on sommitteluvinkit, ruudukko, ajastin ja näkymän analyysi laitteessa.",
       "image": "https://artemleonich.github.io/kadr-support/assets/icon.png",
-      "downloadUrl": "https://apps.apple.com/app/id6850552062"
+      "downloadUrl": "https://apps.apple.com/app/id6850552062",
+      "softwareVersion": "1.0.2",
+      "inLanguage": [
+        "ar-SA",
+        "bn-BD",
+        "ca",
+        "zh-Hans",
+        "zh-Hant",
+        "hr",
+        "cs",
+        "da",
+        "nl-NL",
+        "en-AU",
+        "en-CA",
+        "en-GB",
+        "en-US",
+        "fi",
+        "fr-FR",
+        "fr-CA",
+        "de-DE",
+        "el",
+        "gu-IN",
+        "he",
+        "hi",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "kn-IN",
+        "ko",
+        "ms",
+        "ml-IN",
+        "mr-IN",
+        "no",
+        "or-IN",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "pa-IN",
+        "ro",
+        "ru",
+        "sk",
+        "sl-SI",
+        "es-MX",
+        "es-ES",
+        "sv",
+        "ta-IN",
+        "te-IN",
+        "th",
+        "tr",
+        "ur-PK",
+        "vi"
+      ]
     }
   ]
 }</script>
+<link href="llms.txt" rel="describedby" type="text/plain"/>
 </head>
 <body>
 <a class="skip" href="#main">Siirry sisältöön</a>
@@ -131,13 +183,13 @@
 <div><h3>Maisemaa</h3><p>Suorista ensin puhelin. Päätä sitten, paljonko taivasta haluat kuvaan. Kokeile molempia muutoksia samaan majakkaan.</p><a class="under" href="composition.html">Suorista horisontti →</a></div>
 <div><h3>Henkilöä</h3><p>Valitse kameran korkeus, jätä tilaa katseen suuntaan ja tarkista rajaus reunoilta.</p><a class="under" href="portrait.html">Ota muotokuva tai selfie →</a></div>
 <div><h3>Esinettä</h3><p>Katso, miksi kohde siirtyy näytöllä vasemmalle, kun käännät puhelinta oikealle.</p><a class="under" href="subject.html">Kohdista piste ja rengas →</a></div></div></section>
-<section class="wrap faq" id="faq"><h2>Usein kysyttyä</h2><div><details><summary>Miten pyydän vinkin?</summary><p>Napauta ensin kohdetta ja sitten lamppua. Painikkeen nimi on versiossa 1.0.0 ”Idea” ja versiossa 1.0.1 ”Mitä voisin parantaa?”. Odota kuvan päivittymistä. Peru pyyntö napauttamalla ”Pysäytä”. Paina suljinpainiketta, kun olet valmis.</p></details><details><summary>Miten tämä eroaa ruudukosta?</summary><p>Ruudukon viivat näkyvät tyhjääkin taustaa vasten. Jos kohde erottuu selvästi, Kadr voi keskitystilassa ehdottaa, mihin suuntaan puhelinta kannattaa kääntää. Jos kohde on jo keskellä, pidä puhelin paikallaan.</p></details><details><summary>Voinko ottaa selfien?</summary><p>Kyllä. Vaihda etukameraan ja aseta ajastin. <a href="portrait.html#selfie">Tarkista asentosi ja katseesi suunta</a> ennen kuvan ottamista.</p></details><details><summary>Pitääkö minun ladata malli?</summary><p>Ei. Perusvinkkeihin riittävät iPhone ja kameran käyttöoikeus. Valinnainen mallipaketti mahdollistaa tarkemman analyysin yhteensopivilla laitteilla. <a href="privacy.html#model">Näin se toimii</a>.</p></details><details><summary>Miksi vinkit eivät näy?</summary><p>Tarkista sovelluksen versio. Versiossa 1.0.0 saat vinkin napauttamalla ”Idea”. Asento-opas ja kolmen ilmeen sarja lisättiin <a href="portrait.html#preview">versiossa 1.0.1</a>. Sivu käsittelee kumpaakin versiota. Tarkista App Storesta, mikä versio on saatavillasi.</p></details></div></section>
+<section class="wrap faq" id="faq"><h2>Usein kysyttyä</h2><div><details id="ask"><summary>Miten pyydän vinkin?</summary><p>Napauta kuvauskohdetta ja sitten lamppukuvaketta, jossa lukee ”Vinkkejä?”. Odota, että vinkki tulee näkyviin. Voit perua pyynnön napauttamalla ”Pysäytä”. Päätät itse, milloin otat kuvan.</p></details><details><summary>Miten tämä eroaa ruudukosta?</summary><p>Ruudukon viivat näkyvät tyhjääkin taustaa vasten. Jos kohde erottuu selvästi, Kadr voi keskitystilassa ehdottaa, mihin suuntaan puhelinta kannattaa kääntää. Jos kohde on jo keskellä, pidä puhelin paikallaan.</p></details><details><summary>Voinko ottaa selfien?</summary><p>Kyllä. Vaihda etukameraan ja aseta ajastin. <a href="portrait.html#selfie">Tarkista asentosi ja katseesi suunta</a> ennen kuvan ottamista.</p></details><details><summary>Pitääkö minun ladata malli?</summary><p>Ei. Perusvinkkeihin riittävät iPhone ja kameran käyttöoikeus. Valinnainen mallipaketti mahdollistaa tarkemman analyysin yhteensopivilla laitteilla. <a href="privacy.html#model">Näin se toimii</a>.</p></details><details id="posing"><summary>Mistä löydän vinkkejä poseeraukseen?</summary><p>Avaa ”Vinkit” ja valitse ”<a href="portrait.html#preview">Seisoma- ja istuma-asennot</a>”. Tätä osiota ei ole versiossa 1.0.0. Saat sen käyttöön päivittämällä sovelluksen versioon 1.0.2.</p></details></div></section>
 <div class="wrap help"><a class="under" href="support.html">Kysymyksiä · Tuki →</a></div>
 <section class="wrap specs" id="app"><h2>Sopiiko Kadr sinulle?</h2>
-<div><p><strong>Kadr · Kuvausopas</strong> · Artem Leonov · iPhone · iOS 18.0+. Maksuton Venäjän App Storessa. Sovellus analysoi sommittelua ja kohteen paikkaa. Se ei käännä tekstiä.</p>
+<div><p><strong>Kadr – Valokuvausopas</strong> · Artem Leonov · iPhone · iOS 18.0+. Maksuton Venäjän App Storessa. Sovellus analysoi sommittelua ja kohteen paikkaa. Se ei käännä tekstiä.</p>
 <p>Käytä etu- tai takakameraa, ota puhutut vinkit käyttöön tai aseta ajastin. Perusanalyysi toimii iPhonessa ilman verkkoyhteyttä. <a href="privacy.html">Mitä kuvillesi tapahtuu?</a>.</p>
 <p>Apple mainitsee myös Macit, joissa on M1 tai uudempi siru ja macOS 15.0 tai uudempi, sekä Apple Visionin, jossa on visionOS 2.0 tai uudempi. Kadr on suunniteltu iPhonelle. Kameran toimintaa ei ole testattu Macilla eikä Apple Visionilla.</p>
-<p class="stamp">Tiedot tarkistettu <time datetime="2026-12-30">30. joulukuuta 2026</time>. <a href="https://apps.apple.com/app/id6850552062">Katso tiedot App Storesta</a>.</p><p class="stamp" id="release-status">Versioiden 1.0.0 ja 1.0.1 käyttöliittymä on venäjänkielinen. Tässä on esimakua versiosta 1.0.2 sivun alareunan valikossa mainituilla kielillä. Tätä versiota ei ole vielä julkaistu App Storessa.</p></div></section></main>
+<p class="stamp">Tiedot tarkistettu <time datetime="2026-12-30">30. joulukuuta 2026</time>. <a href="https://apps.apple.com/app/id6850552062">Katso tiedot App Storesta</a>.</p><p class="stamp" id="release-status">1.0.2 · <a href="https://apps.apple.com/app/id6850552062">App Store</a> · Kameran käyttöliittymä ja kuvausvinkit ovat nyt saatavilla useammalla kielellä. Voit kuunnella vinkit, jos iPhonessa on valitun kielen puheääni.</p></div></section></main>
 <footer class="wrap"><span>© 2026 Artem Leonov</span><a href="./#guide">Kuvaus</a><a href="./#faq">Kysymyksiä</a><a href="support.html">Tuki</a><a href="privacy.html">Tietosuoja</a><a href="https://apps.apple.com/app/id6850552062">App Store</a><details class="languages" id="languages"><summary aria-describedby="release-status" aria-label="Kieli · Suomi">Kieli · Suomi</summary><nav aria-label="Kieli" class="crumbs"><a dir="rtl" href="../ar-SA/" hreflang="ar-SA" lang="ar-SA">العربية</a><a dir="ltr" href="../bn-BD/" hreflang="bn-BD" lang="bn-BD">বাংলা</a><a dir="ltr" href="../ca/" hreflang="ca" lang="ca">Català</a><a dir="ltr" href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a dir="ltr" href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a dir="ltr" href="../hr/" hreflang="hr" lang="hr">Hrvatski</a><a dir="ltr" href="../cs/" hreflang="cs" lang="cs">Čeština</a><a dir="ltr" href="../da/" hreflang="da" lang="da">Dansk</a><a dir="ltr" href="../nl-NL/" hreflang="nl-NL" lang="nl-NL">Nederlands</a><a dir="ltr" href="../en-AU/" hreflang="en-AU" lang="en-AU">English (Australia)</a><a dir="ltr" href="../en-CA/" hreflang="en-CA" lang="en-CA">English (Canada)</a><a dir="ltr" href="../en-GB/" hreflang="en-GB" lang="en-GB">English (UK)</a><a dir="ltr" href="../en-US/" hreflang="en-US" lang="en-US">English (US)</a><a aria-current="page" dir="ltr" href="../fi/" hreflang="fi" lang="fi">Suomi</a><a dir="ltr" href="../fr-FR/" hreflang="fr-FR" lang="fr-FR">Français (France)</a><a dir="ltr" href="../fr-CA/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a><a dir="ltr" href="../de-DE/" hreflang="de-DE" lang="de-DE">Deutsch</a><a dir="ltr" href="../el/" hreflang="el" lang="el">Ελληνικά</a><a dir="ltr" href="../gu-IN/" hreflang="gu-IN" lang="gu-IN">ગુજરાતી</a><a dir="rtl" href="../he/" hreflang="he" lang="he">עברית</a><a dir="ltr" href="../hi/" hreflang="hi" lang="hi">हिन्दी</a><a dir="ltr" href="../hu/" hreflang="hu" lang="hu">Magyar</a><a dir="ltr" href="../id/" hreflang="id" lang="id">Bahasa Indonesia</a><a dir="ltr" href="../it/" hreflang="it" lang="it">Italiano</a><a dir="ltr" href="../ja/" hreflang="ja" lang="ja">日本語</a><a dir="ltr" href="../kn-IN/" hreflang="kn-IN" lang="kn-IN">ಕನ್ನಡ</a><a dir="ltr" href="../ko/" hreflang="ko" lang="ko">한국어</a><a dir="ltr" href="../ms/" hreflang="ms" lang="ms">Bahasa Melayu</a><a dir="ltr" href="../ml-IN/" hreflang="ml-IN" lang="ml-IN">മലയാളം</a><a dir="ltr" href="../mr-IN/" hreflang="mr-IN" lang="mr-IN">मराठी</a><a dir="ltr" href="../no/" hreflang="no" lang="no">Norsk</a><a dir="ltr" href="../or-IN/" hreflang="or-IN" lang="or-IN">ଓଡ଼ିଆ</a><a dir="ltr" href="../pl/" hreflang="pl" lang="pl">Polski</a><a dir="ltr" href="../pt-BR/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a dir="ltr" href="../pt-PT/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a><a dir="ltr" href="../pa-IN/" hreflang="pa-IN" lang="pa-IN">ਪੰਜਾਬੀ</a><a dir="ltr" href="../ro/" hreflang="ro" lang="ro">Română</a><a dir="ltr" href="../" hreflang="ru" lang="ru">Русский</a><a dir="ltr" href="../sk/" hreflang="sk" lang="sk">Slovenčina</a><a dir="ltr" href="../sl-SI/" hreflang="sl-SI" lang="sl-SI">Slovenščina</a><a dir="ltr" href="../es-MX/" hreflang="es-MX" lang="es-MX">Español (México)</a><a dir="ltr" href="../es-ES/" hreflang="es-ES" lang="es-ES">Español (España)</a><a dir="ltr" href="../sv/" hreflang="sv" lang="sv">Svenska</a><a dir="ltr" href="../ta-IN/" hreflang="ta-IN" lang="ta-IN">தமிழ்</a><a dir="ltr" href="../te-IN/" hreflang="te-IN" lang="te-IN">తెలుగు</a><a dir="ltr" href="../th/" hreflang="th" lang="th">ไทย</a><a dir="ltr" href="../tr/" hreflang="tr" lang="tr">Türkçe</a><a dir="rtl" href="../ur-PK/" hreflang="ur-PK" lang="ur-PK">اردو</a><a dir="ltr" href="../vi/" hreflang="vi" lang="vi">Tiếng Việt</a></nav></details></footer>
 </body>
 </html>

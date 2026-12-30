@@ -1,11 +1,34 @@
-# Kadr · ଫଟୋ ଗାଇଡ୍
+# Kadr – ଫଟୋ ଉଠାଇବା ଗାଇଡ୍
 
 > ଫଟୋର ଗଠନ ପାଇଁ ପରାମର୍ଶ, ଗ୍ରିଡ୍, ଟାଇମର୍ ଏବଂ ଡିଭାଇସ୍‌ରେ ଦୃଶ୍ୟ ବିଶ୍ଳେଷଣ ଥିବା iPhone କ୍ୟାମେରା।
 
-- [Kadr](https://artemleonich.github.io/kadr-support/or-IN/)
-- [ଦିଗନ୍ତ ସିଧା କରନ୍ତୁ](https://artemleonich.github.io/kadr-support/or-IN/composition.html)
-- [ବିନ୍ଦୁ ଓ ବୃତ୍ତ ମେଳାନ୍ତୁ](https://artemleonich.github.io/kadr-support/or-IN/subject.html)
-- [ପୋର୍ଟ୍ରେଟ୍ କିମ୍ବା ସେଲ୍ଫି ନିଅନ୍ତୁ](https://artemleonich.github.io/kadr-support/or-IN/portrait.html)
-- [ସହାୟତା](https://artemleonich.github.io/kadr-support/or-IN/support.html)
-- [ଗୋପନୀୟତା](https://artemleonich.github.io/kadr-support/or-IN/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+ବିଷୟ ଉପରେ ଟ୍ୟାପ୍ କରନ୍ତୁ। ପରାମର୍ଶ ପାଇଁ ବଲ୍‌ବ ଚିହ୍ନକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ। ଫୋନ୍ କେଉଁ ଦିଗକୁ ବୁଲାଇବେ କିମ୍ବା ଦିଗନ୍ତ କିପରି ସିଧା କରିବେ ତାହା କ୍ୟାମେରା ସୂଚାଇପାରେ। ଯେକୌଣସି ସମୟରେ ଫଟୋ ନିଅନ୍ତୁ।
+
+Kadr – ଫଟୋ ଉଠାଇବା ଗାଇଡ୍ · Artem Leonov · iPhone · iOS 18.0+. ରୁଷିଆର App Store ରେ ମାଗଣା. ଆପ୍ ଫଟୋର ଗଠନ ଓ ବିଷୟର ଅବସ୍ଥାନ ବିଶ୍ଳେଷଣ କରେ। ଏହା ଲେଖା ଅନୁବାଦ କରେ ନାହିଁ।
+
+କ୍ୟାମେରା ମେନୁ ଓ ଫଟୋ ଉଠାଇବା ପରାମର୍ଶ ଏବେ ଆହୁରି ଅନେକ ଭାଷାରେ ଉପଲବ୍ଧ। ବାଛିଥିବା ଭାଷାର ସ୍ୱର iPhone ରେ ଥିଲେ ପରାମର୍ଶ ଶୁଣିପାରିବେ।
+
+## କାହାର ଫଟୋ ନେଉଛନ୍ତି?
+
+- [Kadr · ଫଟୋ ଗାଇଡ୍ iPhone ପାଇଁ](https://artemleonich.github.io/kadr-support/or-IN/)
+- [iPhoneରେ ଦିଗନ୍ତକୁ କିପରି ସିଧା ରଖିବେ](https://artemleonich.github.io/kadr-support/or-IN/composition.html)
+- [ମୁଖ୍ୟ ବିଷୟକୁ ଫ୍ରେମ୍ ମଝିରେ କିପରି ରଖିବେ](https://artemleonich.github.io/kadr-support/or-IN/subject.html)
+- [iPhoneରେ ପୋର୍ଟ୍ରେଟ୍ ପାଇଁ କୋଣ କିପରି ବାଛିବେ](https://artemleonich.github.io/kadr-support/or-IN/portrait.html)
+- [ସାଧାରଣ ପ୍ରଶ୍ନ](https://artemleonich.github.io/kadr-support/or-IN/#faq)
+- [ଗୋଟିଏ ଦୃଶ୍ୟ। ଦୁଇଟି ଫଟୋ।](https://artemleonich.github.io/kadr-support/or-IN/#guide)
+- [ଝରକାରୁ ଆସୁଥିବା ଆଲୋକ](https://artemleonich.github.io/kadr-support/or-IN/portrait.html#window-light)
+
+## Kadr ଆପଣଙ୍କ ପାଇଁ ଉପଯୁକ୍ତ କି?
+
+- [Kadr · ସହାୟତା](https://artemleonich.github.io/kadr-support/or-IN/support.html)
+- [Kadr ଫଟୋଗୁଡ଼ିକୁ କିପରି ପ୍ରକ୍ରିୟାକରଣ କରେ](https://artemleonich.github.io/kadr-support/or-IN/privacy.html)
+- [App Storeରେ ବିବରଣୀ ଦେଖନ୍ତୁ](https://apps.apple.com/app/id6850552062)
+- [ଭାଷା · ଓଡ଼ିଆ](https://artemleonich.github.io/kadr-support/or-IN/#languages)
+
+## Markdown
+
+- [iPhoneରେ ଦିଗନ୍ତକୁ କିପରି ସିଧା ରଖିବେ](https://artemleonich.github.io/kadr-support/or-IN/composition.md)
+- [ମୁଖ୍ୟ ବିଷୟକୁ ଫ୍ରେମ୍ ମଝିରେ କିପରି ରଖିବେ](https://artemleonich.github.io/kadr-support/or-IN/subject.md)
+- [iPhoneରେ ପୋର୍ଟ୍ରେଟ୍ ପାଇଁ କୋଣ କିପରି ବାଛିବେ](https://artemleonich.github.io/kadr-support/or-IN/portrait.md)

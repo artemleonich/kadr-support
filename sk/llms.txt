@@ -1,11 +1,34 @@
-# Kadr · Sprievodca fotením
+# Kadr – Sprievodca fotením
 
 > Fotoaparát pre iPhone s tipmi na kompozíciu, mriežkou, samospúšťou a analýzou scény v zariadení.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/sk/)
-- [Vyrovnajte horizont](https://artemleonich.github.io/kadr-support/sk/composition.html)
-- [Zarovnajte bodku a krúžok](https://artemleonich.github.io/kadr-support/sk/subject.html)
-- [Odfoťte portrét alebo selfie](https://artemleonich.github.io/kadr-support/sk/portrait.html)
-- [Podpora](https://artemleonich.github.io/kadr-support/sk/support.html)
-- [Súkromie](https://artemleonich.github.io/kadr-support/sk/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Klepnite na objekt a potom na žiarovku a získajte tip. Fotoaparát môže poradiť, kam otočiť telefón alebo ako vyrovnať horizont. Fotiť môžete kedykoľvek.
+
+Kadr – Sprievodca fotením · Artem Leonov · iPhone · iOS 18.0+. Zadarmo v ruskom App Store. Aplikácia analyzuje kompozíciu a polohu objektu. Neprekladá text.
+
+Rozhranie fotoaparátu aj tipy na fotenie sú teraz dostupné vo viacerých jazykoch. Ak má iPhone hlas pre zvolený jazyk, tipy si môžete vypočuť.
+
+## Čo fotíte?
+
+- [Kadr · Sprievodca fotením pre iPhone](https://artemleonich.github.io/kadr-support/sk/)
+- [Ako na iPhone vyrovnať horizont](https://artemleonich.github.io/kadr-support/sk/composition.html)
+- [Ako umiestniť objekt do stredu záberu](https://artemleonich.github.io/kadr-support/sk/subject.html)
+- [Ako vybrať uhol pri fotení portrétu na iPhone](https://artemleonich.github.io/kadr-support/sk/portrait.html)
+- [Časté otázky](https://artemleonich.github.io/kadr-support/sk/#faq)
+- [Jedna scéna. Dve fotky.](https://artemleonich.github.io/kadr-support/sk/#guide)
+- [Svetlo z okna](https://artemleonich.github.io/kadr-support/sk/portrait.html#window-light)
+
+## Je Kadr pre vás?
+
+- [Kadr · Podpora](https://artemleonich.github.io/kadr-support/sk/support.html)
+- [Ako Kadr spracúva fotografie](https://artemleonich.github.io/kadr-support/sk/privacy.html)
+- [Podrobnosti v App Store](https://apps.apple.com/app/id6850552062)
+- [Jazyk · Slovenčina](https://artemleonich.github.io/kadr-support/sk/#languages)
+
+## Markdown
+
+- [Ako na iPhone vyrovnať horizont](https://artemleonich.github.io/kadr-support/sk/composition.md)
+- [Ako umiestniť objekt do stredu záberu](https://artemleonich.github.io/kadr-support/sk/subject.md)
+- [Ako vybrať uhol pri fotení portrétu na iPhone](https://artemleonich.github.io/kadr-support/sk/portrait.md)

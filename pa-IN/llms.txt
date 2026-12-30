@@ -1,11 +1,34 @@
-# Kadr · ਫ਼ੋਟੋ ਗਾਈਡ
+# Kadr – ਫ਼ੋਟੋ ਖਿੱਚਣ ਦੀ ਗਾਈਡ
 
 > ਫ਼ੋਟੋ ਦੀ ਬਣਤਰ ਲਈ ਸੁਝਾਅ, ਗਰਿੱਡ, ਟਾਈਮਰ ਅਤੇ ਡਿਵਾਈਸ ’ਤੇ ਦ੍ਰਿਸ਼ ਦੇ ਵਿਸ਼ਲੇਸ਼ਣ ਵਾਲਾ iPhone ਕੈਮਰਾ।
 
-- [Kadr](https://artemleonich.github.io/kadr-support/pa-IN/)
-- [ਦਿਸਹੱਦਾ ਸਿੱਧਾ ਕਰੋ](https://artemleonich.github.io/kadr-support/pa-IN/composition.html)
-- [ਬਿੰਦੂ ਅਤੇ ਚੱਕਰ ਮਿਲਾਓ](https://artemleonich.github.io/kadr-support/pa-IN/subject.html)
-- [ਪੋਰਟਰੇਟ ਜਾਂ ਸੈਲਫ਼ੀ ਖਿੱਚੋ](https://artemleonich.github.io/kadr-support/pa-IN/portrait.html)
-- [ਮਦਦ](https://artemleonich.github.io/kadr-support/pa-IN/support.html)
-- [ਪਰਦੇਦਾਰੀ](https://artemleonich.github.io/kadr-support/pa-IN/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+ਵਿਸ਼ੇ ’ਤੇ ਟੈਪ ਕਰੋ ਅਤੇ ਸੁਝਾਅ ਲਈ ਬਲਬ ’ਤੇ ਟੈਪ ਕਰੋ। ਕੈਮਰਾ ਦੱਸ ਸਕਦਾ ਹੈ ਕਿ ਫ਼ੋਨ ਕਿਧਰ ਘੁਮਾਉਣਾ ਹੈ ਜਾਂ ਦਿਸਹੱਦਾ ਕਿਵੇਂ ਸਿੱਧਾ ਕਰਨਾ ਹੈ। ਜਦੋਂ ਮਰਜ਼ੀ ਫ਼ੋਟੋ ਖਿੱਚੋ।
+
+Kadr – ਫ਼ੋਟੋ ਖਿੱਚਣ ਦੀ ਗਾਈਡ · Artem Leonov · iPhone · iOS 18.0+. ਰੂਸ ਦੇ App Store ’ਤੇ ਮੁਫ਼ਤ. ਐਪ ਫ਼ੋਟੋ ਦੀ ਬਣਤਰ ਅਤੇ ਵਿਸ਼ੇ ਦੀ ਸਥਿਤੀ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦੀ ਹੈ। ਇਹ ਲਿਖਤ ਦਾ ਅਨੁਵਾਦ ਨਹੀਂ ਕਰਦੀ।
+
+ਕੈਮਰੇ ਦੇ ਮੀਨੂ ਤੇ ਫ਼ੋਟੋ ਖਿੱਚਣ ਦੇ ਸੁਝਾਅ ਹੁਣ ਹੋਰ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਵੀ ਉਪਲਬਧ ਹਨ। ਜੇ iPhone ਉੱਤੇ ਚੁਣੀ ਭਾਸ਼ਾ ਲਈ ਆਵਾਜ਼ ਉਪਲਬਧ ਹੈ ਤਾਂ ਸੁਝਾਅ ਸੁਣ ਵੀ ਸਕਦੇ ਹੋ।
+
+## ਕਿਸ ਦੀ ਫ਼ੋਟੋ ਖਿੱਚ ਰਹੇ ਹੋ?
+
+- [Kadr · ਫ਼ੋਟੋ ਗਾਈਡ iPhone ਲਈ](https://artemleonich.github.io/kadr-support/pa-IN/)
+- [iPhone ਨਾਲ ਦਿਸਹੱਦੇ ਨੂੰ ਸਿੱਧਾ ਕਿਵੇਂ ਰੱਖੀਏ](https://artemleonich.github.io/kadr-support/pa-IN/composition.html)
+- [ਮੁੱਖ ਵਿਸ਼ੇ ਨੂੰ ਫਰੇਮ ਦੇ ਵਿਚਕਾਰ ਕਿਵੇਂ ਰੱਖੀਏ](https://artemleonich.github.io/kadr-support/pa-IN/subject.html)
+- [iPhone ਨਾਲ ਪੋਰਟਰੇਟ ਲਈ ਕੋਣ ਕਿਵੇਂ ਚੁਣੀਏ](https://artemleonich.github.io/kadr-support/pa-IN/portrait.html)
+- [ਅਕਸਰ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲ](https://artemleonich.github.io/kadr-support/pa-IN/#faq)
+- [ਇੱਕ ਦ੍ਰਿਸ਼। ਦੋ ਫ਼ੋਟੋਆਂ।](https://artemleonich.github.io/kadr-support/pa-IN/#guide)
+- [ਖਿੜਕੀ ਤੋਂ ਆਉਂਦੀ ਰੌਸ਼ਨੀ](https://artemleonich.github.io/kadr-support/pa-IN/portrait.html#window-light)
+
+## ਕੀ Kadr ਤੁਹਾਡੇ ਕੰਮ ਆਵੇਗਾ?
+
+- [Kadr · ਮਦਦ](https://artemleonich.github.io/kadr-support/pa-IN/support.html)
+- [Kadr ਫ਼ੋਟੋਆਂ ਉੱਤੇ ਕੰਮ ਕਿਵੇਂ ਕਰਦਾ ਹੈ](https://artemleonich.github.io/kadr-support/pa-IN/privacy.html)
+- [App Store ਵਿੱਚ ਵੇਰਵੇ ਦੇਖੋ](https://apps.apple.com/app/id6850552062)
+- [ਭਾਸ਼ਾ · ਪੰਜਾਬੀ](https://artemleonich.github.io/kadr-support/pa-IN/#languages)
+
+## Markdown
+
+- [iPhone ਨਾਲ ਦਿਸਹੱਦੇ ਨੂੰ ਸਿੱਧਾ ਕਿਵੇਂ ਰੱਖੀਏ](https://artemleonich.github.io/kadr-support/pa-IN/composition.md)
+- [ਮੁੱਖ ਵਿਸ਼ੇ ਨੂੰ ਫਰੇਮ ਦੇ ਵਿਚਕਾਰ ਕਿਵੇਂ ਰੱਖੀਏ](https://artemleonich.github.io/kadr-support/pa-IN/subject.md)
+- [iPhone ਨਾਲ ਪੋਰਟਰੇਟ ਲਈ ਕੋਣ ਕਿਵੇਂ ਚੁਣੀਏ](https://artemleonich.github.io/kadr-support/pa-IN/portrait.md)

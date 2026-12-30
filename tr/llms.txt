@@ -1,11 +1,34 @@
-# Kadr · Fotoğraf rehberi
+# Kadr – Fotoğraf Rehberi
 
 > Kompozisyon ipuçları, ızgara, zamanlayıcı ve cihazda sahne analizi sunan iPhone kamerası.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/tr/)
-- [Ufku düzleştirin](https://artemleonich.github.io/kadr-support/tr/composition.html)
-- [Nokta ve halkayı hizalayın](https://artemleonich.github.io/kadr-support/tr/subject.html)
-- [Portre veya selfie çekin](https://artemleonich.github.io/kadr-support/tr/portrait.html)
-- [Destek](https://artemleonich.github.io/kadr-support/tr/support.html)
-- [Gizlilik](https://artemleonich.github.io/kadr-support/tr/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Konuya, ardından ipucu almak için ampul simgesine dokunun. Kamera telefonu hangi yöne çevireceğinizi veya ufku nasıl düzleştireceğinizi önerebilir. İstediğiniz an fotoğraf çekebilirsiniz.
+
+Kadr – Fotoğraf Rehberi · Artem Leonov · iPhone · iOS 18.0+. Rusya App Store’da ücretsiz. Uygulama kompozisyonu ve konunun konumunu analiz eder. Metin çevirisi yapmaz.
+
+Kamera arayüzü ve çekim ipuçları artık daha fazla dilde. iPhone’unuzda seçtiğiniz dil için bir ses varsa ipuçlarını dinleyebilirsiniz.
+
+## Neyi fotoğraflıyorsunuz?
+
+- [Kadr · Fotoğraf rehberi iPhone için](https://artemleonich.github.io/kadr-support/tr/)
+- [iPhone’da ufuk çizgisi nasıl düzeltilir?](https://artemleonich.github.io/kadr-support/tr/composition.html)
+- [Konu kadrajın ortasına nasıl yerleştirilir?](https://artemleonich.github.io/kadr-support/tr/subject.html)
+- [iPhone’da portre açısı nasıl seçilir?](https://artemleonich.github.io/kadr-support/tr/portrait.html)
+- [Sık sorulan sorular](https://artemleonich.github.io/kadr-support/tr/#faq)
+- [Tek sahne. İki fotoğraf.](https://artemleonich.github.io/kadr-support/tr/#guide)
+- [Pencereden gelen ışık](https://artemleonich.github.io/kadr-support/tr/portrait.html#window-light)
+
+## Kadr size uygun mu?
+
+- [Kadr · Destek](https://artemleonich.github.io/kadr-support/tr/support.html)
+- [Kadr fotoğrafları nasıl işler?](https://artemleonich.github.io/kadr-support/tr/privacy.html)
+- [App Store’da ayrıntılara bakın](https://apps.apple.com/app/id6850552062)
+- [Dil · Türkçe](https://artemleonich.github.io/kadr-support/tr/#languages)
+
+## Markdown
+
+- [iPhone’da ufuk çizgisi nasıl düzeltilir?](https://artemleonich.github.io/kadr-support/tr/composition.md)
+- [Konu kadrajın ortasına nasıl yerleştirilir?](https://artemleonich.github.io/kadr-support/tr/subject.md)
+- [iPhone’da portre açısı nasıl seçilir?](https://artemleonich.github.io/kadr-support/tr/portrait.md)

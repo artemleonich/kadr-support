@@ -1,11 +1,34 @@
-# Kadr · ఫోటో గైడ్
+# Kadr – ఫోటో గైడ్
 
 > ఫోటో కూర్పుకు చిట్కాలు, గ్రిడ్, టైమర్ అలాగే పరికరంలోనే దృశ్య విశ్లేషణ ఉన్న iPhone కెమెరా.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/te-IN/)
-- [క్షితిజాన్ని సరిచేయండి](https://artemleonich.github.io/kadr-support/te-IN/composition.html)
-- [చుక్కను వృత్తంతో కలపండి](https://artemleonich.github.io/kadr-support/te-IN/subject.html)
-- [పోర్ట్రెయిట్ లేదా సెల్ఫీ తీయండి](https://artemleonich.github.io/kadr-support/te-IN/portrait.html)
-- [సహాయం](https://artemleonich.github.io/kadr-support/te-IN/support.html)
-- [గోప్యత](https://artemleonich.github.io/kadr-support/te-IN/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+అంశాన్ని నొక్కండి. సలహా కోసం బల్బ్ గుర్తును నొక్కండి. ఫోన్‌ను ఎటువైపు తిప్పాలో లేదా క్షితిజాన్ని ఎలా సరిచేయాలో కెమెరా సూచించవచ్చు. ఎప్పుడైనా ఫోటో తీయవచ్చు.
+
+Kadr – ఫోటో గైడ్ · Artem Leonov · iPhone · iOS 18.0+. రష్యా App Store లో ఉచితం. యాప్ ఫోటో కూర్పును, అంశం స్థానాన్ని విశ్లేషిస్తుంది. ఇది వచనాన్ని అనువదించదు.
+
+కెమెరా మెనూలు, ఫోటోలు తీయడానికి సూచనలు ఇప్పుడు మరిన్ని భాషల్లో అందుబాటులో ఉన్నాయి. ఎంచుకున్న భాషకు iPhoneలో వాయిస్ ఉంటే సూచనలు వినవచ్చు.
+
+## దేన్ని ఫోటో తీస్తున్నారు?
+
+- [Kadr · ఫోటో గైడ్ iPhone కోసం](https://artemleonich.github.io/kadr-support/te-IN/)
+- [iPhoneలో క్షితిజ రేఖను నిటారుగా ఉంచడం ఎలా](https://artemleonich.github.io/kadr-support/te-IN/composition.html)
+- [ప్రధాన అంశాన్ని ఫ్రేమ్ మధ్యలో ఉంచడం ఎలా](https://artemleonich.github.io/kadr-support/te-IN/subject.html)
+- [iPhoneలో పోర్ట్రెయిట్ కోసం కోణాన్ని ఎలా ఎంచుకోవాలి](https://artemleonich.github.io/kadr-support/te-IN/portrait.html)
+- [తరచూ అడిగే ప్రశ్నలు](https://artemleonich.github.io/kadr-support/te-IN/#faq)
+- [ఒక దృశ్యం. రెండు ఫోటోలు.](https://artemleonich.github.io/kadr-support/te-IN/#guide)
+- [కిటికీ నుంచి వచ్చే వెలుతురు](https://artemleonich.github.io/kadr-support/te-IN/portrait.html#window-light)
+
+## Kadr మీకు సరిపోతుందా?
+
+- [Kadr · సహాయం](https://artemleonich.github.io/kadr-support/te-IN/support.html)
+- [Kadr ఫోటోలను ఎలా ప్రాసెస్ చేస్తుంది](https://artemleonich.github.io/kadr-support/te-IN/privacy.html)
+- [App Storeలో వివరాలు చూడండి](https://apps.apple.com/app/id6850552062)
+- [భాష · తెలుగు](https://artemleonich.github.io/kadr-support/te-IN/#languages)
+
+## Markdown
+
+- [iPhoneలో క్షితిజ రేఖను నిటారుగా ఉంచడం ఎలా](https://artemleonich.github.io/kadr-support/te-IN/composition.md)
+- [ప్రధాన అంశాన్ని ఫ్రేమ్ మధ్యలో ఉంచడం ఎలా](https://artemleonich.github.io/kadr-support/te-IN/subject.md)
+- [iPhoneలో పోర్ట్రెయిట్ కోసం కోణాన్ని ఎలా ఎంచుకోవాలి](https://artemleonich.github.io/kadr-support/te-IN/portrait.md)

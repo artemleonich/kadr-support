@@ -1,11 +1,34 @@
-# Kadr · Hướng dẫn chụp ảnh
+# Kadr – Hướng dẫn chụp ảnh
 
 > Camera iPhone với gợi ý bố cục, lưới, hẹn giờ và phân tích cảnh trên thiết bị.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/vi/)
-- [Căn thẳng đường chân trời](https://artemleonich.github.io/kadr-support/vi/composition.html)
-- [Căn chấm và vòng tròn](https://artemleonich.github.io/kadr-support/vi/subject.html)
-- [Chụp chân dung hoặc selfie](https://artemleonich.github.io/kadr-support/vi/portrait.html)
-- [Hỗ trợ](https://artemleonich.github.io/kadr-support/vi/support.html)
-- [Quyền riêng tư](https://artemleonich.github.io/kadr-support/vi/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Chạm vào chủ thể rồi chạm biểu tượng bóng đèn để xin gợi ý. Camera có thể gợi ý hướng xoay điện thoại hoặc cách căn thẳng đường chân trời. Bạn có thể chụp bất cứ lúc nào.
+
+Kadr – Hướng dẫn chụp ảnh · Artem Leonov · iPhone · iOS 18.0+. Miễn phí trên App Store tại Nga. Ứng dụng phân tích bố cục và vị trí chủ thể. Ứng dụng không dịch văn bản.
+
+Giao diện máy ảnh và mẹo chụp ảnh đã có thêm ngôn ngữ. Bạn có thể nghe gợi ý nếu iPhone có giọng đọc cho ngôn ngữ đã chọn.
+
+## Bạn chụp gì?
+
+- [Kadr · Hướng dẫn chụp ảnh cho iPhone](https://artemleonich.github.io/kadr-support/vi/)
+- [Cách căn thẳng đường chân trời trên iPhone](https://artemleonich.github.io/kadr-support/vi/composition.html)
+- [Cách đặt chủ thể vào giữa khung hình](https://artemleonich.github.io/kadr-support/vi/subject.html)
+- [Cách chọn góc chụp chân dung trên iPhone](https://artemleonich.github.io/kadr-support/vi/portrait.html)
+- [Câu hỏi thường gặp](https://artemleonich.github.io/kadr-support/vi/#faq)
+- [Một cảnh. Hai bức ảnh.](https://artemleonich.github.io/kadr-support/vi/#guide)
+- [Ánh sáng từ cửa sổ](https://artemleonich.github.io/kadr-support/vi/portrait.html#window-light)
+
+## Kadr có phù hợp với bạn không?
+
+- [Kadr · Hỗ trợ](https://artemleonich.github.io/kadr-support/vi/support.html)
+- [Cách Kadr xử lý ảnh](https://artemleonich.github.io/kadr-support/vi/privacy.html)
+- [Xem chi tiết trên App Store](https://apps.apple.com/app/id6850552062)
+- [Ngôn ngữ · Tiếng Việt](https://artemleonich.github.io/kadr-support/vi/#languages)
+
+## Markdown
+
+- [Cách căn thẳng đường chân trời trên iPhone](https://artemleonich.github.io/kadr-support/vi/composition.md)
+- [Cách đặt chủ thể vào giữa khung hình](https://artemleonich.github.io/kadr-support/vi/subject.md)
+- [Cách chọn góc chụp chân dung trên iPhone](https://artemleonich.github.io/kadr-support/vi/portrait.md)

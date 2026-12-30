@@ -1,11 +1,34 @@
-# Kadr · فوٹو گائیڈ
+# Kadr – فوٹو گرافی کی رہنمائی
 
 > تصویر کی ترتیب کے مشوروں، گرڈ، ٹائمر اور ڈیوائس پر منظر کے تجزیے والا iPhone کیمرا۔
 
-- [Kadr](https://artemleonich.github.io/kadr-support/ur-PK/)
-- [افق سیدھا کریں](https://artemleonich.github.io/kadr-support/ur-PK/composition.html)
-- [نقطہ اور دائرہ ملائیں](https://artemleonich.github.io/kadr-support/ur-PK/subject.html)
-- [پورٹریٹ یا سیلفی لیں](https://artemleonich.github.io/kadr-support/ur-PK/portrait.html)
-- [مدد](https://artemleonich.github.io/kadr-support/ur-PK/support.html)
-- [رازداری](https://artemleonich.github.io/kadr-support/ur-PK/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+موضوع پر ٹیپ کریں اور مشورے کے لیے بلب پر ٹیپ کریں۔ کیمرا بتا سکتا ہے کہ فون کس طرف گھمائیں یا افق کیسے سیدھا کریں۔ جب چاہیں تصویر لیں۔
+
+Kadr – فوٹو گرافی کی رہنمائی · Artem Leonov · iPhone · iOS 18.0+. روس کے App Store پر مفت. ایپ تصویر کی ترتیب اور موضوع کی جگہ کا تجزیہ کرتی ہے۔ یہ متن کا ترجمہ نہیں کرتی۔
+
+کیمرے کے مینیو اور تصویر کھینچنے کے مشورے اب مزید زبانوں میں دستیاب ہیں۔ اگر iPhone پر منتخب زبان کے لیے آواز دستیاب ہو تو آپ مشورے سن بھی سکتے ہیں۔
+
+## آپ کس کی تصویر لے رہے ہیں؟
+
+- [Kadr · فوٹو گائیڈ iPhone کے لیے](https://artemleonich.github.io/kadr-support/ur-PK/)
+- [iPhone پر افق کیسے سیدھا رکھیں](https://artemleonich.github.io/kadr-support/ur-PK/composition.html)
+- [موضوع کو فریم کے درمیان کیسے رکھیں](https://artemleonich.github.io/kadr-support/ur-PK/subject.html)
+- [iPhone پر پورٹریٹ کا زاویہ کیسے چنیں](https://artemleonich.github.io/kadr-support/ur-PK/portrait.html)
+- [عام سوالات](https://artemleonich.github.io/kadr-support/ur-PK/#faq)
+- [ایک منظر۔ دو تصاویر۔](https://artemleonich.github.io/kadr-support/ur-PK/#guide)
+- [کھڑکی سے آنے والی روشنی](https://artemleonich.github.io/kadr-support/ur-PK/portrait.html#window-light)
+
+## کیا Kadr آپ کے لیے موزوں ہے؟
+
+- [Kadr · مدد](https://artemleonich.github.io/kadr-support/ur-PK/support.html)
+- [Kadr تصاویر پر کیسے کام کرتی ہے](https://artemleonich.github.io/kadr-support/ur-PK/privacy.html)
+- [App Store میں تفصیل دیکھیں](https://apps.apple.com/app/id6850552062)
+- [زبان · اردو](https://artemleonich.github.io/kadr-support/ur-PK/#languages)
+
+## Markdown
+
+- [iPhone پر افق کیسے سیدھا رکھیں](https://artemleonich.github.io/kadr-support/ur-PK/composition.md)
+- [موضوع کو فریم کے درمیان کیسے رکھیں](https://artemleonich.github.io/kadr-support/ur-PK/subject.md)
+- [iPhone پر پورٹریٹ کا زاویہ کیسے چنیں](https://artemleonich.github.io/kadr-support/ur-PK/portrait.md)

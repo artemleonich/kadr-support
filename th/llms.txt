@@ -1,11 +1,34 @@
-# Kadr · คู่มือถ่ายภาพ
+# Kadr คู่มือถ่ายภาพ
 
 > กล้องสำหรับ iPhone พร้อมคำแนะนำการจัดองค์ประกอบภาพ เส้นตาราง ตัวตั้งเวลา และการวิเคราะห์ฉากบนอุปกรณ์
 
-- [Kadr](https://artemleonich.github.io/kadr-support/th/)
-- [ปรับเส้นขอบฟ้าให้ตรง](https://artemleonich.github.io/kadr-support/th/composition.html)
-- [จัดจุดให้ตรงกับวงแหวน](https://artemleonich.github.io/kadr-support/th/subject.html)
-- [ถ่ายภาพบุคคลหรือเซลฟี่](https://artemleonich.github.io/kadr-support/th/portrait.html)
-- [ช่วยเหลือ](https://artemleonich.github.io/kadr-support/th/support.html)
-- [ความเป็นส่วนตัว](https://artemleonich.github.io/kadr-support/th/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+แตะตัวแบบแล้วแตะไอคอนหลอดไฟเพื่อขอคำแนะนำ กล้องอาจแนะนำว่าควรหันโทรศัพท์ไปทางใดหรือปรับเส้นขอบฟ้าให้ตรงอย่างไร ถ่ายภาพได้ทุกเมื่อ
+
+Kadr คู่มือถ่ายภาพ · Artem Leonov · iPhone · iOS 18.0+. ฟรีใน App Store ของรัสเซีย. แอปวิเคราะห์องค์ประกอบภาพและตำแหน่งของตัวแบบ ไม่แปลข้อความ
+
+เพิ่มภาษาสำหรับเมนูกล้องและคำแนะนำในการถ่ายภาพ หาก iPhone มีเสียงอ่านสำหรับภาษาที่เลือก คุณสามารถฟังคำแนะนำได้
+
+## คุณกำลังถ่ายอะไร
+
+- [Kadr · คู่มือถ่ายภาพ สำหรับ iPhone](https://artemleonich.github.io/kadr-support/th/)
+- [วิธีจัดเส้นขอบฟ้าให้ตรงบน iPhone](https://artemleonich.github.io/kadr-support/th/composition.html)
+- [วิธีวางวัตถุไว้กลางภาพ](https://artemleonich.github.io/kadr-support/th/subject.html)
+- [วิธีเลือกมุมถ่ายภาพบุคคลบน iPhone](https://artemleonich.github.io/kadr-support/th/portrait.html)
+- [คำถามที่พบบ่อย](https://artemleonich.github.io/kadr-support/th/#faq)
+- [ฉากเดียว สองภาพ](https://artemleonich.github.io/kadr-support/th/#guide)
+- [แสงจากหน้าต่าง](https://artemleonich.github.io/kadr-support/th/portrait.html#window-light)
+
+## Kadr เหมาะกับคุณไหม
+
+- [Kadr · ช่วยเหลือ](https://artemleonich.github.io/kadr-support/th/support.html)
+- [วิธีที่ Kadr ประมวลผลรูปภาพ](https://artemleonich.github.io/kadr-support/th/privacy.html)
+- [ดูรายละเอียดใน App Store](https://apps.apple.com/app/id6850552062)
+- [ภาษา · ไทย](https://artemleonich.github.io/kadr-support/th/#languages)
+
+## Markdown
+
+- [วิธีจัดเส้นขอบฟ้าให้ตรงบน iPhone](https://artemleonich.github.io/kadr-support/th/composition.md)
+- [วิธีวางวัตถุไว้กลางภาพ](https://artemleonich.github.io/kadr-support/th/subject.md)
+- [วิธีเลือกมุมถ่ายภาพบุคคลบน iPhone](https://artemleonich.github.io/kadr-support/th/portrait.md)

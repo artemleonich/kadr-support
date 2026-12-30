@@ -1,11 +1,34 @@
-# Kadr · מדריך לצילום
+# Kadr – מדריך לצילום
 
 > מצלמה ל־iPhone עם טיפים לקומפוזיציה, רשת, טיימר וניתוח הסצנה במכשיר.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/he/)
-- [ישרו את קו האופק](https://artemleonich.github.io/kadr-support/he/composition.html)
-- [התאימו את הנקודה לטבעת](https://artemleonich.github.io/kadr-support/he/subject.html)
-- [צלמו דיוקן או סלפי](https://artemleonich.github.io/kadr-support/he/portrait.html)
-- [תמיכה](https://artemleonich.github.io/kadr-support/he/support.html)
-- [פרטיות](https://artemleonich.github.io/kadr-support/he/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+נוגעים בנושא הצילום ואז בסמל הנורה כדי לקבל טיפ. המצלמה יכולה להציע לאן לסובב את הטלפון או איך ליישר את האופק. אפשר לצלם בכל רגע.
+
+Kadr – מדריך לצילום · Artem Leonov · iPhone · iOS 18.0+. בחינם ב־App Store ברוסיה. היישום מנתח את הקומפוזיציה ואת מיקום הנושא. הוא אינו מתרגם טקסט.
+
+ממשק המצלמה והטיפים לצילום זמינים כעת בשפות נוספות. אפשר להאזין לטיפים אם ב־iPhone יש קול לשפה שנבחרה.
+
+## מה מצלמים?
+
+- [Kadr · מדריך לצילום ל־iPhone](https://artemleonich.github.io/kadr-support/he/)
+- [איך ליישר את האופק ב־iPhone](https://artemleonich.github.io/kadr-support/he/composition.html)
+- [איך למקם את הנושא במרכז התמונה](https://artemleonich.github.io/kadr-support/he/subject.html)
+- [איך לבחור זווית לצילום דיוקן ב־iPhone](https://artemleonich.github.io/kadr-support/he/portrait.html)
+- [שאלות נפוצות](https://artemleonich.github.io/kadr-support/he/#faq)
+- [סצנה אחת. שתי תמונות.](https://artemleonich.github.io/kadr-support/he/#guide)
+- [אור מהחלון](https://artemleonich.github.io/kadr-support/he/portrait.html#window-light)
+
+## האם Kadr מתאימה לכם?
+
+- [Kadr · תמיכה](https://artemleonich.github.io/kadr-support/he/support.html)
+- [איך Kadr מעבד תמונות](https://artemleonich.github.io/kadr-support/he/privacy.html)
+- [פרטים ב־App Store](https://apps.apple.com/app/id6850552062)
+- [שפה · עברית](https://artemleonich.github.io/kadr-support/he/#languages)
+
+## Markdown
+
+- [איך ליישר את האופק ב־iPhone](https://artemleonich.github.io/kadr-support/he/composition.md)
+- [איך למקם את הנושא במרכז התמונה](https://artemleonich.github.io/kadr-support/he/subject.md)
+- [איך לבחור זווית לצילום דיוקן ב־iPhone](https://artemleonich.github.io/kadr-support/he/portrait.md)

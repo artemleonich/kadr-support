@@ -1,11 +1,34 @@
-# Kadr · Průvodce focením
+# Kadr – Průvodce focením
 
 > Fotoaparát pro iPhone s tipy ke kompozici, mřížkou, samospouští a analýzou scény v zařízení.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/cs/)
-- [Srovnejte horizont](https://artemleonich.github.io/kadr-support/cs/composition.html)
-- [Zarovnejte tečku a kroužek](https://artemleonich.github.io/kadr-support/cs/subject.html)
-- [Vyfoťte portrét nebo selfie](https://artemleonich.github.io/kadr-support/cs/portrait.html)
-- [Podpora](https://artemleonich.github.io/kadr-support/cs/support.html)
-- [Soukromí](https://artemleonich.github.io/kadr-support/cs/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Klepněte na objekt a pak na žárovku. Fotoaparát vám může poradit, kam otočit telefon nebo jak srovnat horizont. Fotit můžete kdykoli.
+
+Kadr – Průvodce focením · Artem Leonov · iPhone · iOS 18.0+. Zdarma v ruském App Storu. Aplikace analyzuje kompozici a polohu objektu. Nepřekládá text.
+
+Rozhraní fotoaparátu i tipy na focení jsou teď k dispozici v dalších jazycích. Pokud má iPhone pro zvolený jazyk dostupný hlas, můžete si tipy poslechnout.
+
+## Co fotíte?
+
+- [Kadr · Průvodce focením pro iPhone](https://artemleonich.github.io/kadr-support/cs/)
+- [Jak na iPhonu srovnat horizont](https://artemleonich.github.io/kadr-support/cs/composition.html)
+- [Jak umístit objekt do středu snímku](https://artemleonich.github.io/kadr-support/cs/subject.html)
+- [Jak vybrat úhel pro portrét na iPhonu](https://artemleonich.github.io/kadr-support/cs/portrait.html)
+- [Časté otázky](https://artemleonich.github.io/kadr-support/cs/#faq)
+- [Jedna scéna. Dvě fotky.](https://artemleonich.github.io/kadr-support/cs/#guide)
+- [Světlo z okna](https://artemleonich.github.io/kadr-support/cs/portrait.html#window-light)
+
+## Hodí se vám Kadr?
+
+- [Kadr · Podpora](https://artemleonich.github.io/kadr-support/cs/support.html)
+- [Jak Kadr zpracovává fotografie](https://artemleonich.github.io/kadr-support/cs/privacy.html)
+- [Podrobnosti v App Storu](https://apps.apple.com/app/id6850552062)
+- [Jazyk · Čeština](https://artemleonich.github.io/kadr-support/cs/#languages)
+
+## Markdown
+
+- [Jak na iPhonu srovnat horizont](https://artemleonich.github.io/kadr-support/cs/composition.md)
+- [Jak umístit objekt do středu snímku](https://artemleonich.github.io/kadr-support/cs/subject.md)
+- [Jak vybrat úhel pro portrét na iPhonu](https://artemleonich.github.io/kadr-support/cs/portrait.md)

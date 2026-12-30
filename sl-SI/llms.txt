@@ -1,11 +1,34 @@
-# Kadr · Fotografski vodnik
+# Kadr – Fotografski vodnik
 
 > Kamera za iPhone z nasveti za kompozicijo, mrežo, samosprožilcem in analizo prizora v napravi.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/sl-SI/)
-- [Poravnajte obzorje](https://artemleonich.github.io/kadr-support/sl-SI/composition.html)
-- [Prekrijte piko in obroč](https://artemleonich.github.io/kadr-support/sl-SI/subject.html)
-- [Posnemite portret ali selfi](https://artemleonich.github.io/kadr-support/sl-SI/portrait.html)
-- [Podpora](https://artemleonich.github.io/kadr-support/sl-SI/support.html)
-- [Zasebnost](https://artemleonich.github.io/kadr-support/sl-SI/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Dotaknite se motiva in nato žarnice za nasvet. Kamera lahko predlaga, kam obrniti telefon ali kako poravnati obzorje. Fotografirate lahko kadar koli.
+
+Kadr – Fotografski vodnik · Artem Leonov · iPhone · iOS 18.0+. Brezplačno v ruski trgovini App Store. Aplikacija analizira kompozicijo in položaj motiva. Besedila ne prevaja.
+
+Vmesnik kamere in fotografski nasveti so na voljo v dodatnih jezikih. Če ima iPhone glas za izbrani jezik, lahko nasvetom prisluhnete.
+
+## Kaj fotografirate?
+
+- [Kadr · Fotografski vodnik za iPhone](https://artemleonich.github.io/kadr-support/sl-SI/)
+- [Kako poravnati obzorje na iPhonu](https://artemleonich.github.io/kadr-support/sl-SI/composition.html)
+- [Kako postaviti motiv v sredino kadra](https://artemleonich.github.io/kadr-support/sl-SI/subject.html)
+- [Kako izbrati kot za portret na iPhonu](https://artemleonich.github.io/kadr-support/sl-SI/portrait.html)
+- [Pogosta vprašanja](https://artemleonich.github.io/kadr-support/sl-SI/#faq)
+- [En prizor. Dve fotografiji.](https://artemleonich.github.io/kadr-support/sl-SI/#guide)
+- [Svetloba skozi okno](https://artemleonich.github.io/kadr-support/sl-SI/portrait.html#window-light)
+
+## Je Kadr prava izbira za vas?
+
+- [Kadr · Podpora](https://artemleonich.github.io/kadr-support/sl-SI/support.html)
+- [Kako Kadr obdeluje fotografije](https://artemleonich.github.io/kadr-support/sl-SI/privacy.html)
+- [Podrobnosti v App Store](https://apps.apple.com/app/id6850552062)
+- [Jezik · Slovenščina](https://artemleonich.github.io/kadr-support/sl-SI/#languages)
+
+## Markdown
+
+- [Kako poravnati obzorje na iPhonu](https://artemleonich.github.io/kadr-support/sl-SI/composition.md)
+- [Kako postaviti motiv v sredino kadra](https://artemleonich.github.io/kadr-support/sl-SI/subject.md)
+- [Kako izbrati kot za portret na iPhonu](https://artemleonich.github.io/kadr-support/sl-SI/portrait.md)

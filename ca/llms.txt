@@ -1,11 +1,34 @@
-# Kadr · Guia de fotografia
+# Kadr – Guia de fotografia
 
 > Càmera per a l’iPhone amb consells de composició, quadrícula, temporitzador i anàlisi de l’escena al dispositiu.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/ca/)
-- [Anivella l’horitzó](https://artemleonich.github.io/kadr-support/ca/composition.html)
-- [Fes coincidir el punt i el cercle](https://artemleonich.github.io/kadr-support/ca/subject.html)
-- [Fes un retrat o una selfie](https://artemleonich.github.io/kadr-support/ca/portrait.html)
-- [Suport](https://artemleonich.github.io/kadr-support/ca/support.html)
-- [Privacitat](https://artemleonich.github.io/kadr-support/ca/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Toca el subjecte i després la bombeta per demanar un consell. La càmera pot indicar-te cap on girar el telèfon o com anivellar l’horitzó. Fes la foto quan vulguis.
+
+Kadr – Guia de fotografia · Artem Leonov · iPhone · iOS 18.0+. Gratuït a l’App Store de Rússia. L’aplicació analitza la composició i la posició del subjecte. No tradueix textos.
+
+La interfície i els consells de fotografia estan disponibles en més idiomes. Pots escoltar els consells si l’iPhone té una veu per a l’idioma triat.
+
+## Què fotografies?
+
+- [Kadr · Guia de fotografia per a iPhone](https://artemleonich.github.io/kadr-support/ca/)
+- [Com anivellar l’horitzó amb l’iPhone](https://artemleonich.github.io/kadr-support/ca/composition.html)
+- [Com centrar el subjecte](https://artemleonich.github.io/kadr-support/ca/subject.html)
+- [Com triar l’angle d’un retrat amb l’iPhone](https://artemleonich.github.io/kadr-support/ca/portrait.html)
+- [Preguntes freqüents](https://artemleonich.github.io/kadr-support/ca/#faq)
+- [Una escena. Dues fotos.](https://artemleonich.github.io/kadr-support/ca/#guide)
+- [Llum de la finestra](https://artemleonich.github.io/kadr-support/ca/portrait.html#window-light)
+
+## Kadr és per a tu?
+
+- [Kadr · Suport](https://artemleonich.github.io/kadr-support/ca/support.html)
+- [Com tracta Kadr les fotos](https://artemleonich.github.io/kadr-support/ca/privacy.html)
+- [Consulta els detalls a l’App Store](https://apps.apple.com/app/id6850552062)
+- [Idioma · Català](https://artemleonich.github.io/kadr-support/ca/#languages)
+
+## Markdown
+
+- [Com anivellar l’horitzó amb l’iPhone](https://artemleonich.github.io/kadr-support/ca/composition.md)
+- [Com centrar el subjecte](https://artemleonich.github.io/kadr-support/ca/subject.md)
+- [Com triar l’angle d’un retrat amb l’iPhone](https://artemleonich.github.io/kadr-support/ca/portrait.md)

@@ -1,11 +1,34 @@
-# Kadr · छायाचित्रण मार्गदर्शक
+# Kadr – छायाचित्रण मार्गदर्शक
 
 > फोटोच्या रचनेसाठी सूचना, ग्रिड, टाइमर आणि डिव्हाइसवर दृश्याचे विश्लेषण असलेला iPhone कॅमेरा.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/mr-IN/)
-- [क्षितिज सरळ करा](https://artemleonich.github.io/kadr-support/mr-IN/composition.html)
-- [बिंदू आणि वर्तुळ जुळवा](https://artemleonich.github.io/kadr-support/mr-IN/subject.html)
-- [पोर्ट्रेट किंवा सेल्फी घ्या](https://artemleonich.github.io/kadr-support/mr-IN/portrait.html)
-- [मदत](https://artemleonich.github.io/kadr-support/mr-IN/support.html)
-- [गोपनीयता](https://artemleonich.github.io/kadr-support/mr-IN/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+विषयावर टॅप करा आणि सूचनेसाठी बल्बवर टॅप करा. फोन कोणत्या दिशेला फिरवावा किंवा क्षितिज कसे सरळ करावे हे कॅमेरा सुचवू शकतो. कधीही फोटो घ्या.
+
+Kadr – छायाचित्रण मार्गदर्शक · Artem Leonov · iPhone · iOS 18.0+. रशियाच्या App Store वर मोफत. ॲप फोटोची रचना आणि विषयाचे स्थान तपासते. ते मजकुराचे भाषांतर करत नाही.
+
+कॅमेऱ्याचे मेनू आणि फोटो काढण्याच्या सूचना आता आणखी भाषांमध्ये उपलब्ध आहेत. निवडलेल्या भाषेचा आवाज iPhone वर उपलब्ध असल्यास सूचना ऐकताही येतात.
+
+## कशाचा फोटो घेत आहात?
+
+- [Kadr · छायाचित्रण मार्गदर्शक iPhone साठी](https://artemleonich.github.io/kadr-support/mr-IN/)
+- [iPhone वर क्षितिज सरळ कसे ठेवावे](https://artemleonich.github.io/kadr-support/mr-IN/composition.html)
+- [मुख्य विषय फ्रेमच्या मध्यभागी कसा ठेवावा](https://artemleonich.github.io/kadr-support/mr-IN/subject.html)
+- [iPhone वर पोर्ट्रेटसाठी कोन कसा निवडावा](https://artemleonich.github.io/kadr-support/mr-IN/portrait.html)
+- [नेहमी विचारले जाणारे प्रश्न](https://artemleonich.github.io/kadr-support/mr-IN/#faq)
+- [एक दृश्य. दोन फोटो.](https://artemleonich.github.io/kadr-support/mr-IN/#guide)
+- [खिडकीतून येणारा प्रकाश](https://artemleonich.github.io/kadr-support/mr-IN/portrait.html#window-light)
+
+## Kadr तुमच्यासाठी योग्य आहे का?
+
+- [Kadr · मदत](https://artemleonich.github.io/kadr-support/mr-IN/support.html)
+- [Kadr फोटोंवर प्रक्रिया कशी करते](https://artemleonich.github.io/kadr-support/mr-IN/privacy.html)
+- [App Store मध्ये तपशील पहा](https://apps.apple.com/app/id6850552062)
+- [भाषा · मराठी](https://artemleonich.github.io/kadr-support/mr-IN/#languages)
+
+## Markdown
+
+- [iPhone वर क्षितिज सरळ कसे ठेवावे](https://artemleonich.github.io/kadr-support/mr-IN/composition.md)
+- [मुख्य विषय फ्रेमच्या मध्यभागी कसा ठेवावा](https://artemleonich.github.io/kadr-support/mr-IN/subject.md)
+- [iPhone वर पोर्ट्रेटसाठी कोन कसा निवडावा](https://artemleonich.github.io/kadr-support/mr-IN/portrait.md)

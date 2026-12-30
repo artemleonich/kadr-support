@@ -1,11 +1,34 @@
-# Kadr · Fotózási útmutató
+# Kadr – Fotózási útmutató
 
 > iPhone-kamera kompozíciós tippekkel, ráccsal, önkioldóval és helyben végzett jelenetelemzéssel.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/hu/)
-- [Igazítsd vízszintesre a horizontot](https://artemleonich.github.io/kadr-support/hu/composition.html)
-- [Illeszd össze a pontot és a gyűrűt](https://artemleonich.github.io/kadr-support/hu/subject.html)
-- [Készíts portrét vagy szelfit](https://artemleonich.github.io/kadr-support/hu/portrait.html)
-- [Támogatás](https://artemleonich.github.io/kadr-support/hu/support.html)
-- [Adatvédelem](https://artemleonich.github.io/kadr-support/hu/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Koppints a témára, majd az izzóra egy tippért. A kamera javasolhatja, merre fordítsd a telefont, vagy hogyan igazítsd vízszintesre a horizontot. Bármikor fotózhatsz.
+
+Kadr – Fotózási útmutató · Artem Leonov · iPhone · iOS 18.0+. Ingyenes az orosz App Store-ban. Az app a kompozíciót és a téma helyzetét elemzi. Szöveget nem fordít.
+
+A kamera kezelőfelülete és a fotózási tippek újabb nyelveken érhetők el. Ha az iPhone-on van hang a választott nyelvhez, a tippeket meg is hallgathatod.
+
+## Mit fotózol?
+
+- [Kadr · Fotózási útmutató iPhone-ra](https://artemleonich.github.io/kadr-support/hu/)
+- [Így igazítsd egyenesre a horizontot iPhone-on](https://artemleonich.github.io/kadr-support/hu/composition.html)
+- [Így helyezd középre a témát](https://artemleonich.github.io/kadr-support/hu/subject.html)
+- [Így válassz látószöget portréhoz iPhone-on](https://artemleonich.github.io/kadr-support/hu/portrait.html)
+- [Gyakori kérdések](https://artemleonich.github.io/kadr-support/hu/#faq)
+- [Egy jelenet. Két fotó.](https://artemleonich.github.io/kadr-support/hu/#guide)
+- [Ablakfény](https://artemleonich.github.io/kadr-support/hu/portrait.html#window-light)
+
+## Neked való a Kadr?
+
+- [Kadr · Támogatás](https://artemleonich.github.io/kadr-support/hu/support.html)
+- [Hogyan kezeli a Kadr a fotókat](https://artemleonich.github.io/kadr-support/hu/privacy.html)
+- [Részletek az App Store-ban](https://apps.apple.com/app/id6850552062)
+- [Nyelv · Magyar](https://artemleonich.github.io/kadr-support/hu/#languages)
+
+## Markdown
+
+- [Így igazítsd egyenesre a horizontot iPhone-on](https://artemleonich.github.io/kadr-support/hu/composition.md)
+- [Így helyezd középre a témát](https://artemleonich.github.io/kadr-support/hu/subject.md)
+- [Így válassz látószöget portréhoz iPhone-on](https://artemleonich.github.io/kadr-support/hu/portrait.md)

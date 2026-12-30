@@ -1,11 +1,34 @@
-# Kadr · Vodič za fotografiranje
+# Kadr – Vodič za fotografiranje
 
 > Kamera za iPhone sa savjetima o kompoziciji, mrežom, samookidačem i analizom scene na uređaju.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/hr/)
-- [Izravnajte horizont](https://artemleonich.github.io/kadr-support/hr/composition.html)
-- [Poravnajte točku i prsten](https://artemleonich.github.io/kadr-support/hr/subject.html)
-- [Snimite portret ili selfie](https://artemleonich.github.io/kadr-support/hr/portrait.html)
-- [Podrška](https://artemleonich.github.io/kadr-support/hr/support.html)
-- [Privatnost](https://artemleonich.github.io/kadr-support/hr/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Dodirnite objekt pa ikonu žarulje za savjet. Kamera može predložiti kamo okrenuti telefon ili kako izravnati horizont. Fotografirajte kad god želite.
+
+Kadr – Vodič za fotografiranje · Artem Leonov · iPhone · iOS 18.0+. Besplatno u ruskom App Storeu. Aplikacija analizira kompoziciju i položaj objekta. Ne prevodi tekst.
+
+Sučelje kamere i savjeti za snimanje dostupni su na više jezika. Savjete možete slušati ako iPhone ima glas za odabrani jezik.
+
+## Što fotografirate?
+
+- [Kadr · Vodič za fotografiranje za iPhone](https://artemleonich.github.io/kadr-support/hr/)
+- [Kako izravnati horizont na iPhoneu](https://artemleonich.github.io/kadr-support/hr/composition.html)
+- [Kako smjestiti motiv u sredinu kadra](https://artemleonich.github.io/kadr-support/hr/subject.html)
+- [Kako odabrati kut za portret na iPhoneu](https://artemleonich.github.io/kadr-support/hr/portrait.html)
+- [Česta pitanja](https://artemleonich.github.io/kadr-support/hr/#faq)
+- [Jedan prizor. Dvije fotografije.](https://artemleonich.github.io/kadr-support/hr/#guide)
+- [Svjetlo s prozora](https://artemleonich.github.io/kadr-support/hr/portrait.html#window-light)
+
+## Je li Kadr za vas?
+
+- [Kadr · Podrška](https://artemleonich.github.io/kadr-support/hr/support.html)
+- [Kako Kadr obrađuje fotografije](https://artemleonich.github.io/kadr-support/hr/privacy.html)
+- [Pogledajte detalje u App Storeu](https://apps.apple.com/app/id6850552062)
+- [Jezik · Hrvatski](https://artemleonich.github.io/kadr-support/hr/#languages)
+
+## Markdown
+
+- [Kako izravnati horizont na iPhoneu](https://artemleonich.github.io/kadr-support/hr/composition.md)
+- [Kako smjestiti motiv u sredinu kadra](https://artemleonich.github.io/kadr-support/hr/subject.md)
+- [Kako odabrati kut za portret na iPhoneu](https://artemleonich.github.io/kadr-support/hr/portrait.md)

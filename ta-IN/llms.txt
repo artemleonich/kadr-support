@@ -1,11 +1,34 @@
-# Kadr · புகைப்பட வழிகாட்டி
+# Kadr – புகைப்பட வழிகாட்டி
 
 > பட அமைப்புக்கான ஆலோசனைகள், கட்டம், டைமர் மற்றும் சாதனத்திலேயே காட்சிப் பகுப்பாய்வு கொண்ட iPhone கேமரா.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/ta-IN/)
-- [தொடுவானத்தை நேராக்கவும்](https://artemleonich.github.io/kadr-support/ta-IN/composition.html)
-- [புள்ளியையும் வட்டத்தையும் பொருத்தவும்](https://artemleonich.github.io/kadr-support/ta-IN/subject.html)
-- [உருவப்படம் அல்லது செல்ஃபி எடுக்கவும்](https://artemleonich.github.io/kadr-support/ta-IN/portrait.html)
-- [உதவி](https://artemleonich.github.io/kadr-support/ta-IN/support.html)
-- [தனியுரிமை](https://artemleonich.github.io/kadr-support/ta-IN/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+பொருளைத் தட்டவும். ஆலோசனை பெற விளக்கு ஐகானைத் தட்டவும். மொபைலை எப்பக்கம் திருப்புவது அல்லது தொடுவானத்தை எப்படி நேராக்குவது எனக் கேமரா பரிந்துரைக்கலாம். எப்போது வேண்டுமானாலும் படம் எடுக்கலாம்.
+
+Kadr – புகைப்பட வழிகாட்டி · Artem Leonov · iPhone · iOS 18.0+. ரஷ்ய App Store இல் இலவசம். செயலி படத்தின் அமைப்பையும் பொருளின் இடத்தையும் பகுப்பாய்வு செய்கிறது. எழுத்தை மொழிபெயர்க்காது.
+
+கேமரா மெனுவும் படம் எடுப்பதற்கான குறிப்புகளும் இப்போது கூடுதல் மொழிகளில் கிடைக்கின்றன. தேர்ந்தெடுத்த மொழிக்கு iPhone இல் குரல் இருந்தால் குறிப்புகளைக் கேட்கலாம்.
+
+## எதைப் படம் எடுக்கிறீர்கள்?
+
+- [Kadr · புகைப்பட வழிகாட்டி iPhone க்கானது](https://artemleonich.github.io/kadr-support/ta-IN/)
+- [iPhone இல் தொடுவானத்தை நேராக்குவது எப்படி](https://artemleonich.github.io/kadr-support/ta-IN/composition.html)
+- [படத்தின் மையத்தில் பொருளை வைப்பது எப்படி](https://artemleonich.github.io/kadr-support/ta-IN/subject.html)
+- [iPhone இல் உருவப்படத்திற்கான கோணத்தைத் தேர்ந்தெடுப்பது எப்படி](https://artemleonich.github.io/kadr-support/ta-IN/portrait.html)
+- [அடிக்கடி கேட்கப்படும் கேள்விகள்](https://artemleonich.github.io/kadr-support/ta-IN/#faq)
+- [ஒரு காட்சி. இரண்டு படங்கள்.](https://artemleonich.github.io/kadr-support/ta-IN/#guide)
+- [சன்னல் வெளிச்சம்](https://artemleonich.github.io/kadr-support/ta-IN/portrait.html#window-light)
+
+## Kadr உங்களுக்கு ஏற்றதா?
+
+- [Kadr · உதவி](https://artemleonich.github.io/kadr-support/ta-IN/support.html)
+- [Kadr புகைப்படங்களை எவ்வாறு செயலாக்குகிறது](https://artemleonich.github.io/kadr-support/ta-IN/privacy.html)
+- [App Store இல் விவரங்களைப் பார்க்கவும்](https://apps.apple.com/app/id6850552062)
+- [மொழி · தமிழ்](https://artemleonich.github.io/kadr-support/ta-IN/#languages)
+
+## Markdown
+
+- [iPhone இல் தொடுவானத்தை நேராக்குவது எப்படி](https://artemleonich.github.io/kadr-support/ta-IN/composition.md)
+- [படத்தின் மையத்தில் பொருளை வைப்பது எப்படி](https://artemleonich.github.io/kadr-support/ta-IN/subject.md)
+- [iPhone இல் உருவப்படத்திற்கான கோணத்தைத் தேர்ந்தெடுப்பது எப்படி](https://artemleonich.github.io/kadr-support/ta-IN/portrait.md)

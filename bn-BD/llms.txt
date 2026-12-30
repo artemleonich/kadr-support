@@ -1,11 +1,34 @@
-# Kadr · ছবি তোলার গাইড
+# Kadr – ছবি তোলার গাইড
 
 > ছবির বিন্যাসের পরামর্শ, গ্রিড, টাইমার ও ডিভাইসে দৃশ্য বিশ্লেষণসহ iPhone ক্যামেরা।
 
-- [Kadr](https://artemleonich.github.io/kadr-support/bn-BD/)
-- [দিগন্ত সোজা করুন](https://artemleonich.github.io/kadr-support/bn-BD/composition.html)
-- [বিন্দু ও বৃত্ত মেলান](https://artemleonich.github.io/kadr-support/bn-BD/subject.html)
-- [পোর্ট্রেট বা সেলফি তুলুন](https://artemleonich.github.io/kadr-support/bn-BD/portrait.html)
-- [সহায়তা](https://artemleonich.github.io/kadr-support/bn-BD/support.html)
-- [গোপনীয়তা](https://artemleonich.github.io/kadr-support/bn-BD/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+বিষয়ে ট্যাপ করে বাল্বের আইকনে ট্যাপ করুন। ক্যামেরা কোন দিকে ঘোরাতে হবে বা দিগন্ত কীভাবে সোজা করবেন তা জানাতে পারে। যেকোনো সময় ছবি তুলুন।
+
+Kadr – ছবি তোলার গাইড · Artem Leonov · iPhone · iOS 18.0+. রাশিয়ার App Store-এ বিনামূল্যে. অ্যাপটি ছবির বিন্যাস ও বিষয়ের অবস্থান বিশ্লেষণ করে। এটি লেখা অনুবাদ করে না।
+
+ক্যামেরার মেনু ও ছবি তোলার পরামর্শ এখন আরও ভাষায় পাওয়া যায়। বেছে নেওয়া ভাষার কণ্ঠস্বর iPhone-এ থাকলে পরামর্শ শুনতেও পারবেন।
+
+## কীসের ছবি তুলছেন?
+
+- [Kadr · ছবি তোলার গাইড iPhone-এর জন্য](https://artemleonich.github.io/kadr-support/bn-BD/)
+- [iPhone-এ দিগন্ত কীভাবে সমান রাখবেন](https://artemleonich.github.io/kadr-support/bn-BD/composition.html)
+- [বিষয়টি কীভাবে ছবির কেন্দ্রে আনবেন](https://artemleonich.github.io/kadr-support/bn-BD/subject.html)
+- [iPhone-এ পোর্ট্রেটের জন্য কীভাবে কোণ বাছবেন](https://artemleonich.github.io/kadr-support/bn-BD/portrait.html)
+- [সাধারণ প্রশ্ন](https://artemleonich.github.io/kadr-support/bn-BD/#faq)
+- [একটি দৃশ্য। দুটি ছবি।](https://artemleonich.github.io/kadr-support/bn-BD/#guide)
+- [জানালার আলো](https://artemleonich.github.io/kadr-support/bn-BD/portrait.html#window-light)
+
+## Kadr কি আপনার জন্য উপযুক্ত?
+
+- [Kadr · সহায়তা](https://artemleonich.github.io/kadr-support/bn-BD/support.html)
+- [Kadr কীভাবে ছবি প্রক্রিয়া করে](https://artemleonich.github.io/kadr-support/bn-BD/privacy.html)
+- [App Store-এ বিবরণ দেখুন](https://apps.apple.com/app/id6850552062)
+- [ভাষা · বাংলা](https://artemleonich.github.io/kadr-support/bn-BD/#languages)
+
+## Markdown
+
+- [iPhone-এ দিগন্ত কীভাবে সমান রাখবেন](https://artemleonich.github.io/kadr-support/bn-BD/composition.md)
+- [বিষয়টি কীভাবে ছবির কেন্দ্রে আনবেন](https://artemleonich.github.io/kadr-support/bn-BD/subject.md)
+- [iPhone-এ পোর্ট্রেটের জন্য কীভাবে কোণ বাছবেন](https://artemleonich.github.io/kadr-support/bn-BD/portrait.md)

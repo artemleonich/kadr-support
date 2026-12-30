@@ -1,11 +1,34 @@
-# Kadr · Fotogids
+# Kadr – Fotografiegids
 
 > Camera voor iPhone met compositietips, raster, zelfontspanner en scèneanalyse op het toestel.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/nl-NL/)
-- [Zet de horizon recht](https://artemleonich.github.io/kadr-support/nl-NL/composition.html)
-- [Breng de stip en de ring samen](https://artemleonich.github.io/kadr-support/nl-NL/subject.html)
-- [Maak een portret of selfie](https://artemleonich.github.io/kadr-support/nl-NL/portrait.html)
-- [Support](https://artemleonich.github.io/kadr-support/nl-NL/support.html)
-- [Privacy](https://artemleonich.github.io/kadr-support/nl-NL/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Tik op je onderwerp en dan op het lampje voor een tip. De camera kan aangeven welke kant je op moet draaien of hoe je de horizon recht zet. Je kunt op elk moment een foto maken.
+
+Kadr – Fotografiegids · Artem Leonov · iPhone · iOS 18.0+. Gratis in de Russische App Store. De app analyseert de compositie en de positie van het onderwerp. De app vertaalt geen tekst.
+
+De camera-interface en de fototips zijn nu in meer talen beschikbaar. Je kunt de tips beluisteren als je iPhone een stem voor de gekozen taal heeft.
+
+## Wat fotografeer je?
+
+- [Kadr · Fotogids voor iPhone](https://artemleonich.github.io/kadr-support/nl-NL/)
+- [Zo zet je de horizon recht op je iPhone](https://artemleonich.github.io/kadr-support/nl-NL/composition.html)
+- [Zo zet je het onderwerp in het midden](https://artemleonich.github.io/kadr-support/nl-NL/subject.html)
+- [Zo kies je de hoek voor een portret op je iPhone](https://artemleonich.github.io/kadr-support/nl-NL/portrait.html)
+- [Veelgestelde vragen](https://artemleonich.github.io/kadr-support/nl-NL/#faq)
+- [Eén scène. Twee foto’s.](https://artemleonich.github.io/kadr-support/nl-NL/#guide)
+- [Licht van het raam](https://artemleonich.github.io/kadr-support/nl-NL/portrait.html#window-light)
+
+## Past Kadr bij jou?
+
+- [Kadr · Support](https://artemleonich.github.io/kadr-support/nl-NL/support.html)
+- [Hoe Kadr foto’s verwerkt](https://artemleonich.github.io/kadr-support/nl-NL/privacy.html)
+- [Bekijk details in de App Store](https://apps.apple.com/app/id6850552062)
+- [Taal · Nederlands](https://artemleonich.github.io/kadr-support/nl-NL/#languages)
+
+## Markdown
+
+- [Zo zet je de horizon recht op je iPhone](https://artemleonich.github.io/kadr-support/nl-NL/composition.md)
+- [Zo zet je het onderwerp in het midden](https://artemleonich.github.io/kadr-support/nl-NL/subject.md)
+- [Zo kies je de hoek voor een portret op je iPhone](https://artemleonich.github.io/kadr-support/nl-NL/portrait.md)

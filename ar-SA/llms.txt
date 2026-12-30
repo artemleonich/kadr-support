@@ -1,11 +1,34 @@
-# Kadr · دليل التصوير
+# Kadr دليل التصوير
 
 > كاميرا iPhone بنصائح للتكوين وشبكة ومؤقت وتحليل للمشهد على الجهاز.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/ar-SA/)
-- [سوِّ خط الأفق](https://artemleonich.github.io/kadr-support/ar-SA/composition.html)
-- [طابق النقطة مع الحلقة](https://artemleonich.github.io/kadr-support/ar-SA/subject.html)
-- [التقط صورة شخصية أو سيلفي](https://artemleonich.github.io/kadr-support/ar-SA/portrait.html)
-- [الدعم](https://artemleonich.github.io/kadr-support/ar-SA/support.html)
-- [الخصوصية](https://artemleonich.github.io/kadr-support/ar-SA/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+اضغط على العنصر ثم على رمز المصباح لطلب نصيحة. قد تقترح الكاميرا جهة تدوير الهاتف أو طريقة تسوية الأفق. التقط الصورة متى شئت.
+
+Kadr دليل التصوير · Artem Leonov · iPhone · iOS 18.0+. مجانًا في App Store الروسي. يحلّل التطبيق تكوين الصورة وموقع العنصر ولا يترجم النصوص.
+
+أصبحت واجهة الكاميرا ونصائح التصوير متاحة بلغات إضافية. يمكنك الاستماع إلى النصائح إذا توفر على iPhone صوت للغة التي اخترتها.
+
+## ماذا تصوّر؟
+
+- [Kadr · دليل التصوير على iPhone](https://artemleonich.github.io/kadr-support/ar-SA/)
+- [كيف تضبط خط الأفق على iPhone](https://artemleonich.github.io/kadr-support/ar-SA/composition.html)
+- [كيف تضع العنصر في وسط الصورة](https://artemleonich.github.io/kadr-support/ar-SA/subject.html)
+- [كيف تختار زاوية تصوير الأشخاص على iPhone](https://artemleonich.github.io/kadr-support/ar-SA/portrait.html)
+- [الأسئلة الشائعة](https://artemleonich.github.io/kadr-support/ar-SA/#faq)
+- [مشهد واحد. صورتان.](https://artemleonich.github.io/kadr-support/ar-SA/#guide)
+- [ضوء النافذة](https://artemleonich.github.io/kadr-support/ar-SA/portrait.html#window-light)
+
+## هل يناسبك Kadr؟
+
+- [Kadr · الدعم](https://artemleonich.github.io/kadr-support/ar-SA/support.html)
+- [كيف يعالج Kadr الصور](https://artemleonich.github.io/kadr-support/ar-SA/privacy.html)
+- [راجع التفاصيل في App Store](https://apps.apple.com/app/id6850552062)
+- [اللغة · العربية](https://artemleonich.github.io/kadr-support/ar-SA/#languages)
+
+## Markdown
+
+- [كيف تضبط خط الأفق على iPhone](https://artemleonich.github.io/kadr-support/ar-SA/composition.md)
+- [كيف تضع العنصر في وسط الصورة](https://artemleonich.github.io/kadr-support/ar-SA/subject.md)
+- [كيف تختار زاوية تصوير الأشخاص على iPhone](https://artemleonich.github.io/kadr-support/ar-SA/portrait.md)

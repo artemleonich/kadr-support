@@ -1,11 +1,34 @@
-# Kadr · Fotoguide
+# Kadr – Fotoguide
 
 > Kamera til iPhone med kompositionstips, gitter, selvudløser og analyse af motivet på enheden.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/da/)
-- [Ret horisonten op](https://artemleonich.github.io/kadr-support/da/composition.html)
-- [Få prik og ring til at mødes](https://artemleonich.github.io/kadr-support/da/subject.html)
-- [Tag et portræt eller en selfie](https://artemleonich.github.io/kadr-support/da/portrait.html)
-- [Support](https://artemleonich.github.io/kadr-support/da/support.html)
-- [Anonymitet](https://artemleonich.github.io/kadr-support/da/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Tryk på motivet og derefter på pæren for at få et tip. Kameraet kan foreslå, hvilken vej du skal dreje telefonen, eller hvordan du retter horisonten op. Tag billedet, når du vil.
+
+Kadr – Fotoguide · Artem Leonov · iPhone · iOS 18.0+. Gratis i den russiske App Store. Appen analyserer kompositionen og motivets placering. Den oversætter ikke tekst.
+
+Kameraets brugerflade og fototips fås nu på flere sprog. Få tips læst op, hvis din iPhone har en stemme til det valgte sprog.
+
+## Hvad fotograferer du?
+
+- [Kadr · Fotoguide til iPhone](https://artemleonich.github.io/kadr-support/da/)
+- [Sådan retter du horisonten op på iPhone](https://artemleonich.github.io/kadr-support/da/composition.html)
+- [Sådan placerer du motivet i midten](https://artemleonich.github.io/kadr-support/da/subject.html)
+- [Sådan vælger du en vinkel til et portræt på iPhone](https://artemleonich.github.io/kadr-support/da/portrait.html)
+- [Ofte stillede spørgsmål](https://artemleonich.github.io/kadr-support/da/#faq)
+- [Ét motiv. To fotos.](https://artemleonich.github.io/kadr-support/da/#guide)
+- [Lys fra vinduet](https://artemleonich.github.io/kadr-support/da/portrait.html#window-light)
+
+## Er Kadr noget for dig?
+
+- [Kadr · Support](https://artemleonich.github.io/kadr-support/da/support.html)
+- [Sådan behandler Kadr billeder](https://artemleonich.github.io/kadr-support/da/privacy.html)
+- [Se detaljer i App Store](https://apps.apple.com/app/id6850552062)
+- [Sprog · Dansk](https://artemleonich.github.io/kadr-support/da/#languages)
+
+## Markdown
+
+- [Sådan retter du horisonten op på iPhone](https://artemleonich.github.io/kadr-support/da/composition.md)
+- [Sådan placerer du motivet i midten](https://artemleonich.github.io/kadr-support/da/subject.md)
+- [Sådan vælger du en vinkel til et portræt på iPhone](https://artemleonich.github.io/kadr-support/da/portrait.md)

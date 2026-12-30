@@ -1,11 +1,34 @@
-# Kadr · Poradnik fotograficzny
+# Kadr – Poradnik fotograficzny
 
 > Aparat na iPhone’a ze wskazówkami dotyczącymi kompozycji, siatką, samowyzwalaczem i analizą sceny na urządzeniu.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/pl/)
-- [Wyrównaj horyzont](https://artemleonich.github.io/kadr-support/pl/composition.html)
-- [Nałóż kropkę na okrąg](https://artemleonich.github.io/kadr-support/pl/subject.html)
-- [Zrób portret lub selfie](https://artemleonich.github.io/kadr-support/pl/portrait.html)
-- [Pomoc](https://artemleonich.github.io/kadr-support/pl/support.html)
-- [Prywatność](https://artemleonich.github.io/kadr-support/pl/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Stuknij obiekt, a potem żarówkę, aby poprosić o wskazówkę. Aparat może podpowiedzieć, w którą stronę obrócić telefon lub jak wyrównać horyzont. Zdjęcie zrobisz w każdej chwili.
+
+Kadr – Poradnik fotograficzny · Artem Leonov · iPhone · iOS 18.0+. Bezpłatnie w rosyjskim App Store. Aplikacja analizuje kompozycję i położenie obiektu. Nie tłumaczy tekstu.
+
+Interfejs aparatu i porady fotograficzne są teraz dostępne w kolejnych językach. Jeśli iPhone obsługuje głos w wybranym języku, możesz słuchać podpowiedzi.
+
+## Co fotografujesz?
+
+- [Kadr · Poradnik fotograficzny na iPhone’a](https://artemleonich.github.io/kadr-support/pl/)
+- [Jak wyrównać horyzont na iPhonie](https://artemleonich.github.io/kadr-support/pl/composition.html)
+- [Jak umieścić obiekt w środku kadru](https://artemleonich.github.io/kadr-support/pl/subject.html)
+- [Jak wybrać kąt do portretu na iPhonie](https://artemleonich.github.io/kadr-support/pl/portrait.html)
+- [Częste pytania](https://artemleonich.github.io/kadr-support/pl/#faq)
+- [Jedna scena. Dwa zdjęcia.](https://artemleonich.github.io/kadr-support/pl/#guide)
+- [Światło z okna](https://artemleonich.github.io/kadr-support/pl/portrait.html#window-light)
+
+## Czy Kadr jest dla Ciebie?
+
+- [Kadr · Pomoc](https://artemleonich.github.io/kadr-support/pl/support.html)
+- [Jak Kadr przetwarza zdjęcia](https://artemleonich.github.io/kadr-support/pl/privacy.html)
+- [Zobacz szczegóły w App Store](https://apps.apple.com/app/id6850552062)
+- [Język · Polski](https://artemleonich.github.io/kadr-support/pl/#languages)
+
+## Markdown
+
+- [Jak wyrównać horyzont na iPhonie](https://artemleonich.github.io/kadr-support/pl/composition.md)
+- [Jak umieścić obiekt w środku kadru](https://artemleonich.github.io/kadr-support/pl/subject.md)
+- [Jak wybrać kąt do portretu na iPhonie](https://artemleonich.github.io/kadr-support/pl/portrait.md)

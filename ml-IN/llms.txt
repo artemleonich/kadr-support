@@ -1,11 +1,34 @@
-# Kadr · ഫോട്ടോ ഗൈഡ്
+# Kadr – ഫോട്ടോ സഹായി
 
 > ചിത്രഘടനയ്ക്കുള്ള നിർദേശങ്ങൾ, ഗ്രിഡ്, ടൈമർ, ഉപകരണത്തിൽ തന്നെ ദൃശ്യവിശകലനം എന്നിവയുള്ള iPhone ക്യാമറ.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/ml-IN/)
-- [ചക്രവാളം നേരെയാക്കുക](https://artemleonich.github.io/kadr-support/ml-IN/composition.html)
-- [ബിന്ദുവും വൃത്തവും ചേർക്കുക](https://artemleonich.github.io/kadr-support/ml-IN/subject.html)
-- [പോർട്രെയ്റ്റോ സെൽഫിയോ എടുക്കുക](https://artemleonich.github.io/kadr-support/ml-IN/portrait.html)
-- [സഹായം](https://artemleonich.github.io/kadr-support/ml-IN/support.html)
-- [സ്വകാര്യത](https://artemleonich.github.io/kadr-support/ml-IN/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+വിഷയത്തിൽ ടാപ്പ് ചെയ്യുക. നിർദേശത്തിനായി ബൾബ് ഐക്കൺ ടാപ്പ് ചെയ്യുക. ഫോൺ എങ്ങോട്ട് തിരിക്കണം അല്ലെങ്കിൽ ചക്രവാളം എങ്ങനെ നേരെയാക്കണം എന്ന് ക്യാമറ നിർദേശിച്ചേക്കാം. എപ്പോൾ വേണമെങ്കിലും ഫോട്ടോ എടുക്കാം.
+
+Kadr – ഫോട്ടോ സഹായി · Artem Leonov · iPhone · iOS 18.0+. റഷ്യയിലെ App Store-ൽ സൗജന്യം. ആപ്പ് ചിത്രത്തിന്റെ ഘടനയും വിഷയത്തിന്റെ സ്ഥാനവും വിശകലനം ചെയ്യുന്നു. ടെക്‌സ്‌റ്റ് വിവർത്തനം ചെയ്യില്ല.
+
+ക്യാമറ മെനുവും ഫോട്ടോ എടുക്കാനുള്ള നിർദേശങ്ങളും ഇപ്പോൾ കൂടുതൽ ഭാഷകളിൽ ലഭ്യമാണ്. തിരഞ്ഞെടുത്ത ഭാഷയിൽ iPhone-ൽ ശബ്ദം ലഭ്യമാണെങ്കിൽ നിർദേശങ്ങൾ കേൾക്കാം.
+
+## എന്തിന്റെ ഫോട്ടോ എടുക്കുന്നു?
+
+- [Kadr · ഫോട്ടോ ഗൈഡ് iPhone-നായി](https://artemleonich.github.io/kadr-support/ml-IN/)
+- [iPhone ഉപയോഗിച്ച് ചക്രവാളം നേരെയാക്കാം](https://artemleonich.github.io/kadr-support/ml-IN/composition.html)
+- [പ്രധാന വിഷയത്തെ ചിത്രത്തിന്റെ മധ്യത്തിൽ നിർത്താം](https://artemleonich.github.io/kadr-support/ml-IN/subject.html)
+- [iPhone-ൽ പോർട്രെയ്റ്റിന് അനുയോജ്യമായ കോണം തിരഞ്ഞെടുക്കാം](https://artemleonich.github.io/kadr-support/ml-IN/portrait.html)
+- [പതിവ് ചോദ്യങ്ങൾ](https://artemleonich.github.io/kadr-support/ml-IN/#faq)
+- [ഒരു ദൃശ്യം. രണ്ട് ഫോട്ടോകൾ.](https://artemleonich.github.io/kadr-support/ml-IN/#guide)
+- [ജനലിലൂടെയുള്ള വെളിച്ചം](https://artemleonich.github.io/kadr-support/ml-IN/portrait.html#window-light)
+
+## Kadr നിങ്ങൾക്ക് ചേരുമോ?
+
+- [Kadr · സഹായം](https://artemleonich.github.io/kadr-support/ml-IN/support.html)
+- [Kadr എങ്ങനെ ഫോട്ടോകൾ കൈകാര്യം ചെയ്യുന്നു](https://artemleonich.github.io/kadr-support/ml-IN/privacy.html)
+- [App Store-ൽ വിശദാംശങ്ങൾ കാണുക](https://apps.apple.com/app/id6850552062)
+- [ഭാഷ · മലയാളം](https://artemleonich.github.io/kadr-support/ml-IN/#languages)
+
+## Markdown
+
+- [iPhone ഉപയോഗിച്ച് ചക്രവാളം നേരെയാക്കാം](https://artemleonich.github.io/kadr-support/ml-IN/composition.md)
+- [പ്രധാന വിഷയത്തെ ചിത്രത്തിന്റെ മധ്യത്തിൽ നിർത്താം](https://artemleonich.github.io/kadr-support/ml-IN/subject.md)
+- [iPhone-ൽ പോർട്രെയ്റ്റിന് അനുയോജ്യമായ കോണം തിരഞ്ഞെടുക്കാം](https://artemleonich.github.io/kadr-support/ml-IN/portrait.md)

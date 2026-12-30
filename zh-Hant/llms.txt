@@ -1,11 +1,34 @@
-# Kadr · 攝影指南
+# Kadr 拍照指南
 
 > 這款 iPhone 相機提供構圖建議、格線與定時拍攝功能，並在裝置上分析場景。
 
-- [Kadr](https://artemleonich.github.io/kadr-support/zh-Hant/)
-- [調平地平線](https://artemleonich.github.io/kadr-support/zh-Hant/composition.html)
-- [對齊圓點和圓環](https://artemleonich.github.io/kadr-support/zh-Hant/subject.html)
-- [拍攝人像或自拍](https://artemleonich.github.io/kadr-support/zh-Hant/portrait.html)
-- [支援](https://artemleonich.github.io/kadr-support/zh-Hant/support.html)
-- [隱私權](https://artemleonich.github.io/kadr-support/zh-Hant/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+點一下主體，再點燈泡圖示取得建議。相機可以提示你往哪邊轉動手機，或如何調平地平線。你隨時都能拍照。
+
+Kadr 拍照指南 · Artem Leonov · iPhone · iOS 18.0+. 俄羅斯 App Store 免費提供. 此 App 分析構圖與主體位置，不提供文字翻譯。
+
+相機介面和拍攝提示現在支援更多語言。如果 iPhone 有提供所選語言的語音，也能聆聽提示。
+
+## 你想拍什麼？
+
+- [Kadr · 攝影指南 適用於 iPhone](https://artemleonich.github.io/kadr-support/zh-Hant/)
+- [如何用 iPhone 拍出水平的地平線](https://artemleonich.github.io/kadr-support/zh-Hant/composition.html)
+- [如何讓主體置中](https://artemleonich.github.io/kadr-support/zh-Hant/subject.html)
+- [如何用 iPhone 選擇人像拍攝角度](https://artemleonich.github.io/kadr-support/zh-Hant/portrait.html)
+- [常見問題](https://artemleonich.github.io/kadr-support/zh-Hant/#faq)
+- [同一個場景。 兩張照片。](https://artemleonich.github.io/kadr-support/zh-Hant/#guide)
+- [窗邊光線](https://artemleonich.github.io/kadr-support/zh-Hant/portrait.html#window-light)
+
+## Kadr 適合你嗎？
+
+- [Kadr · 支援](https://artemleonich.github.io/kadr-support/zh-Hant/support.html)
+- [Kadr 如何處理照片](https://artemleonich.github.io/kadr-support/zh-Hant/privacy.html)
+- [前往 App Store 查看詳細資訊](https://apps.apple.com/app/id6850552062)
+- [語言 · 繁體中文](https://artemleonich.github.io/kadr-support/zh-Hant/#languages)
+
+## Markdown
+
+- [如何用 iPhone 拍出水平的地平線](https://artemleonich.github.io/kadr-support/zh-Hant/composition.md)
+- [如何讓主體置中](https://artemleonich.github.io/kadr-support/zh-Hant/subject.md)
+- [如何用 iPhone 選擇人像拍攝角度](https://artemleonich.github.io/kadr-support/zh-Hant/portrait.md)

@@ -1,11 +1,34 @@
-# Kadr · ಛಾಯಾಗ್ರಹಣ ಮಾರ್ಗದರ್ಶಿ
+# Kadr – ಫೋಟೋ ಮಾರ್ಗದರ್ಶಿ
 
 > ಚಿತ್ರದ ವಿನ್ಯಾಸಕ್ಕೆ ಸಲಹೆಗಳು, ಗ್ರಿಡ್, ಟೈಮರ್ ಮತ್ತು ಸಾಧನದಲ್ಲೇ ದೃಶ್ಯ ವಿಶ್ಲೇಷಣೆ ಇರುವ iPhone ಕ್ಯಾಮೆರಾ.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/kn-IN/)
-- [ದಿಗಂತವನ್ನು ನೇರಗೊಳಿಸಿ](https://artemleonich.github.io/kadr-support/kn-IN/composition.html)
-- [ಚುಕ್ಕೆ ಮತ್ತು ವೃತ್ತವನ್ನು ಹೊಂದಿಸಿ](https://artemleonich.github.io/kadr-support/kn-IN/subject.html)
-- [ಭಾವಚಿತ್ರ ಅಥವಾ ಸೆಲ್ಫಿ ತೆಗೆಯಿರಿ](https://artemleonich.github.io/kadr-support/kn-IN/portrait.html)
-- [ಸಹಾಯ](https://artemleonich.github.io/kadr-support/kn-IN/support.html)
-- [ಗೌಪ್ಯತೆ](https://artemleonich.github.io/kadr-support/kn-IN/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+ವಿಷಯವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ. ಸಲಹೆಗಾಗಿ ಬಲ್ಬ್ ಗುರುತನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ. ಫೋನ್ ಅನ್ನು ಯಾವ ಕಡೆಗೆ ತಿರುಗಿಸಬೇಕು ಅಥವಾ ದಿಗಂತವನ್ನು ಹೇಗೆ ನೇರಗೊಳಿಸಬೇಕು ಎಂದು ಕ್ಯಾಮೆರಾ ಸೂಚಿಸಬಹುದು. ಯಾವಾಗ ಬೇಕಾದರೂ ಫೋಟೋ ತೆಗೆಯಿರಿ.
+
+Kadr – ಫೋಟೋ ಮಾರ್ಗದರ್ಶಿ · Artem Leonov · iPhone · iOS 18.0+. ರಷ್ಯಾದ App Store ನಲ್ಲಿ ಉಚಿತ. ಆ್ಯಪ್ ಚಿತ್ರದ ವಿನ್ಯಾಸ ಮತ್ತು ವಿಷಯದ ಸ್ಥಾನವನ್ನು ವಿಶ್ಲೇಷಿಸುತ್ತದೆ. ಇದು ಪಠ್ಯವನ್ನು ಅನುವಾದಿಸುವುದಿಲ್ಲ.
+
+ಕ್ಯಾಮೆರಾ ಮೆನುಗಳು ಮತ್ತು ಫೋಟೋ ತೆಗೆಯುವ ಸಲಹೆಗಳು ಈಗ ಇನ್ನಷ್ಟು ಭಾಷೆಗಳಲ್ಲಿ ಲಭ್ಯವಿವೆ. ಆಯ್ಕೆ ಮಾಡಿದ ಭಾಷೆಗೆ iPhone ನಲ್ಲಿ ಧ್ವನಿ ಲಭ್ಯವಿದ್ದರೆ ಸಲಹೆಗಳನ್ನು ಕೇಳಬಹುದು.
+
+## ಏನನ್ನು ಛಾಯಾಗ್ರಹಣ ಮಾಡುತ್ತಿದ್ದೀರಿ?
+
+- [Kadr · ಛಾಯಾಗ್ರಹಣ ಮಾರ್ಗದರ್ಶಿ iPhone ಗಾಗಿ](https://artemleonich.github.io/kadr-support/kn-IN/)
+- [iPhone ನಲ್ಲಿ ದಿಗಂತವನ್ನು ನೇರವಾಗಿಡುವುದು ಹೇಗೆ](https://artemleonich.github.io/kadr-support/kn-IN/composition.html)
+- [ವಿಷಯವನ್ನು ಚೌಕಟ್ಟಿನ ಮಧ್ಯದಲ್ಲಿಡುವುದು ಹೇಗೆ](https://artemleonich.github.io/kadr-support/kn-IN/subject.html)
+- [iPhone ನಲ್ಲಿ ಭಾವಚಿತ್ರಕ್ಕೆ ಸರಿಯಾದ ಕೋನವನ್ನು ಆಯ್ಕೆ ಮಾಡುವುದು ಹೇಗೆ](https://artemleonich.github.io/kadr-support/kn-IN/portrait.html)
+- [ಪದೇ ಪದೇ ಕೇಳುವ ಪ್ರಶ್ನೆಗಳು](https://artemleonich.github.io/kadr-support/kn-IN/#faq)
+- [ಒಂದು ದೃಶ್ಯ. ಎರಡು ಫೋಟೋಗಳು.](https://artemleonich.github.io/kadr-support/kn-IN/#guide)
+- [ಕಿಟಕಿಯಿಂದ ಬರುವ ಬೆಳಕು](https://artemleonich.github.io/kadr-support/kn-IN/portrait.html#window-light)
+
+## Kadr ನಿಮಗೆ ಸೂಕ್ತವೇ?
+
+- [Kadr · ಸಹಾಯ](https://artemleonich.github.io/kadr-support/kn-IN/support.html)
+- [Kadr ಫೋಟೋಗಳನ್ನು ಹೇಗೆ ಸಂಸ್ಕರಿಸುತ್ತದೆ](https://artemleonich.github.io/kadr-support/kn-IN/privacy.html)
+- [App Store ನಲ್ಲಿ ವಿವರಗಳನ್ನು ನೋಡಿ](https://apps.apple.com/app/id6850552062)
+- [ಭಾಷೆ · ಕನ್ನಡ](https://artemleonich.github.io/kadr-support/kn-IN/#languages)
+
+## Markdown
+
+- [iPhone ನಲ್ಲಿ ದಿಗಂತವನ್ನು ನೇರವಾಗಿಡುವುದು ಹೇಗೆ](https://artemleonich.github.io/kadr-support/kn-IN/composition.md)
+- [ವಿಷಯವನ್ನು ಚೌಕಟ್ಟಿನ ಮಧ್ಯದಲ್ಲಿಡುವುದು ಹೇಗೆ](https://artemleonich.github.io/kadr-support/kn-IN/subject.md)
+- [iPhone ನಲ್ಲಿ ಭಾವಚಿತ್ರಕ್ಕೆ ಸರಿಯಾದ ಕೋನವನ್ನು ಆಯ್ಕೆ ಮಾಡುವುದು ಹೇಗೆ](https://artemleonich.github.io/kadr-support/kn-IN/portrait.md)

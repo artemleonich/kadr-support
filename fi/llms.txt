@@ -1,11 +1,34 @@
-# Kadr · Kuvausopas
+# Kadr – Valokuvausopas
 
 > iPhone-kamera, jossa on sommitteluvinkit, ruudukko, ajastin ja näkymän analyysi laitteessa.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/fi/)
-- [Suorista horisontti](https://artemleonich.github.io/kadr-support/fi/composition.html)
-- [Kohdista piste ja rengas](https://artemleonich.github.io/kadr-support/fi/subject.html)
-- [Ota muotokuva tai selfie](https://artemleonich.github.io/kadr-support/fi/portrait.html)
-- [Tuki](https://artemleonich.github.io/kadr-support/fi/support.html)
-- [Tietosuoja](https://artemleonich.github.io/kadr-support/fi/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Napauta kohdetta ja pyydä vinkki napauttamalla lamppua. Kamera voi ehdottaa, mihin suuntaan puhelinta kannattaa kääntää tai miten horisontti suoristetaan. Voit ottaa kuvan milloin vain.
+
+Kadr – Valokuvausopas · Artem Leonov · iPhone · iOS 18.0+. Maksuton Venäjän App Storessa. Sovellus analysoi sommittelua ja kohteen paikkaa. Se ei käännä tekstiä.
+
+Kameran käyttöliittymä ja kuvausvinkit ovat nyt saatavilla useammalla kielellä. Voit kuunnella vinkit, jos iPhonessa on valitun kielen puheääni.
+
+## Mitä kuvaat?
+
+- [Kadr · Kuvausopas iPhonelle](https://artemleonich.github.io/kadr-support/fi/)
+- [Näin suoristat horisontin iPhonella](https://artemleonich.github.io/kadr-support/fi/composition.html)
+- [Näin keskität kohteen](https://artemleonich.github.io/kadr-support/fi/subject.html)
+- [Näin valitset kuvakulman muotokuvalle iPhonella](https://artemleonich.github.io/kadr-support/fi/portrait.html)
+- [Usein kysyttyä](https://artemleonich.github.io/kadr-support/fi/#faq)
+- [Yksi näkymä. Kaksi kuvaa.](https://artemleonich.github.io/kadr-support/fi/#guide)
+- [Ikkunavalo](https://artemleonich.github.io/kadr-support/fi/portrait.html#window-light)
+
+## Sopiiko Kadr sinulle?
+
+- [Kadr · Tuki](https://artemleonich.github.io/kadr-support/fi/support.html)
+- [Miten Kadr käsittelee kuvia](https://artemleonich.github.io/kadr-support/fi/privacy.html)
+- [Katso tiedot App Storesta](https://apps.apple.com/app/id6850552062)
+- [Kieli · Suomi](https://artemleonich.github.io/kadr-support/fi/#languages)
+
+## Markdown
+
+- [Näin suoristat horisontin iPhonella](https://artemleonich.github.io/kadr-support/fi/composition.md)
+- [Näin keskität kohteen](https://artemleonich.github.io/kadr-support/fi/subject.md)
+- [Näin valitset kuvakulman muotokuvalle iPhonella](https://artemleonich.github.io/kadr-support/fi/portrait.md)

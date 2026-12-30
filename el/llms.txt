@@ -1,11 +1,34 @@
-# Kadr · Οδηγός φωτογραφίας
+# Kadr – Οδηγός φωτογραφίας
 
 > Κάμερα για iPhone με συμβουλές σύνθεσης, πλέγμα, χρονοδιακόπτη και ανάλυση σκηνής στη συσκευή.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/el/)
-- [Ισιώστε τον ορίζοντα](https://artemleonich.github.io/kadr-support/el/composition.html)
-- [Βάλτε την τελεία στο κέντρο του κύκλου](https://artemleonich.github.io/kadr-support/el/subject.html)
-- [Τραβήξτε πορτρέτο ή selfie](https://artemleonich.github.io/kadr-support/el/portrait.html)
-- [Υποστήριξη](https://artemleonich.github.io/kadr-support/el/support.html)
-- [Απόρρητο](https://artemleonich.github.io/kadr-support/el/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Αγγίξτε το θέμα και μετά το εικονίδιο της λάμπας για συμβουλή. Η κάμερα μπορεί να προτείνει προς τα πού να στρέψετε το τηλέφωνο ή πώς να ισιώσετε τον ορίζοντα. Τραβήξτε φωτογραφία όποτε θέλετε.
+
+Kadr – Οδηγός φωτογραφίας · Artem Leonov · iPhone · iOS 18.0+. Δωρεάν στο ρωσικό App Store. Η εφαρμογή αναλύει τη σύνθεση και τη θέση του θέματος. Δεν μεταφράζει κείμενο.
+
+Το μενού της κάμερας και οι συμβουλές λήψης διατίθενται σε περισσότερες γλώσσες. Μπορείτε να ακούτε τις συμβουλές αν το iPhone διαθέτει φωνή για τη γλώσσα που επιλέξατε.
+
+## Τι φωτογραφίζετε;
+
+- [Kadr · Οδηγός φωτογραφίας για iPhone](https://artemleonich.github.io/kadr-support/el/)
+- [Πώς να ισιώσετε τον ορίζοντα στο iPhone](https://artemleonich.github.io/kadr-support/el/composition.html)
+- [Πώς να βάλετε το θέμα στο κέντρο](https://artemleonich.github.io/kadr-support/el/subject.html)
+- [Πώς να επιλέξετε γωνία για πορτρέτο στο iPhone](https://artemleonich.github.io/kadr-support/el/portrait.html)
+- [Συχνές ερωτήσεις](https://artemleonich.github.io/kadr-support/el/#faq)
+- [Μία σκηνή. Δύο φωτογραφίες.](https://artemleonich.github.io/kadr-support/el/#guide)
+- [Φως από το παράθυρο](https://artemleonich.github.io/kadr-support/el/portrait.html#window-light)
+
+## Σας ταιριάζει το Kadr;
+
+- [Kadr · Υποστήριξη](https://artemleonich.github.io/kadr-support/el/support.html)
+- [Πώς επεξεργάζεται το Kadr τις φωτογραφίες](https://artemleonich.github.io/kadr-support/el/privacy.html)
+- [Δείτε λεπτομέρειες στο App Store](https://apps.apple.com/app/id6850552062)
+- [Γλώσσα · Ελληνικά](https://artemleonich.github.io/kadr-support/el/#languages)
+
+## Markdown
+
+- [Πώς να ισιώσετε τον ορίζοντα στο iPhone](https://artemleonich.github.io/kadr-support/el/composition.md)
+- [Πώς να βάλετε το θέμα στο κέντρο](https://artemleonich.github.io/kadr-support/el/subject.md)
+- [Πώς να επιλέξετε γωνία για πορτρέτο στο iPhone](https://artemleonich.github.io/kadr-support/el/portrait.md)

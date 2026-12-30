@@ -1,11 +1,34 @@
-# Kadr · Guida fotografica
+# Kadr – Guida fotografica
 
 > Fotocamera per iPhone con consigli sulla composizione, griglia, timer e analisi della scena sul dispositivo.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/it/)
-- [Raddrizza l’orizzonte](https://artemleonich.github.io/kadr-support/it/composition.html)
-- [Sovrapponi il punto e il cerchio](https://artemleonich.github.io/kadr-support/it/subject.html)
-- [Scatta un ritratto o un selfie](https://artemleonich.github.io/kadr-support/it/portrait.html)
-- [Supporto](https://artemleonich.github.io/kadr-support/it/support.html)
-- [Privacy](https://artemleonich.github.io/kadr-support/it/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Tocca il soggetto e poi la lampadina per chiedere un consiglio. La fotocamera può indicarti da che parte girare il telefono o come raddrizzare l’orizzonte. Scatta quando vuoi.
+
+Kadr – Guida fotografica · Artem Leonov · iPhone · iOS 18.0+. Gratis sull’App Store russo. L’app analizza la composizione e la posizione del soggetto. Non traduce il testo.
+
+L’interfaccia e i consigli di scatto sono ora disponibili in più lingue. Se sul tuo iPhone è disponibile una voce per la lingua scelta, puoi ascoltare i consigli.
+
+## Cosa fotografi?
+
+- [Kadr · Guida fotografica per iPhone](https://artemleonich.github.io/kadr-support/it/)
+- [Come raddrizzare l’orizzonte su iPhone](https://artemleonich.github.io/kadr-support/it/composition.html)
+- [Come centrare il soggetto](https://artemleonich.github.io/kadr-support/it/subject.html)
+- [Come scegliere l’angolazione per un ritratto su iPhone](https://artemleonich.github.io/kadr-support/it/portrait.html)
+- [Domande frequenti](https://artemleonich.github.io/kadr-support/it/#faq)
+- [Una scena. Due foto.](https://artemleonich.github.io/kadr-support/it/#guide)
+- [Luce dalla finestra](https://artemleonich.github.io/kadr-support/it/portrait.html#window-light)
+
+## Kadr fa per te?
+
+- [Kadr · Supporto](https://artemleonich.github.io/kadr-support/it/support.html)
+- [Come Kadr tratta le foto](https://artemleonich.github.io/kadr-support/it/privacy.html)
+- [Vedi i dettagli nell’App Store](https://apps.apple.com/app/id6850552062)
+- [Lingua · Italiano](https://artemleonich.github.io/kadr-support/it/#languages)
+
+## Markdown
+
+- [Come raddrizzare l’orizzonte su iPhone](https://artemleonich.github.io/kadr-support/it/composition.md)
+- [Come centrare il soggetto](https://artemleonich.github.io/kadr-support/it/subject.md)
+- [Come scegliere l’angolazione per un ritratto su iPhone](https://artemleonich.github.io/kadr-support/it/portrait.md)

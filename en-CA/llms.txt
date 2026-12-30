@@ -1,11 +1,34 @@
-# Kadr Photo Guide
+# Kadr – Photography Guide
 
 > An iPhone camera with composition tips, a grid, a timer and on-device scene analysis.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/en-CA/)
-- [Horizon and composition](https://artemleonich.github.io/kadr-support/en-CA/composition.html)
-- [Centre a subject](https://artemleonich.github.io/kadr-support/en-CA/subject.html)
-- [Portraits and selfies](https://artemleonich.github.io/kadr-support/en-CA/portrait.html)
-- [Support](https://artemleonich.github.io/kadr-support/en-CA/support.html)
-- [Privacy](https://artemleonich.github.io/kadr-support/en-CA/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Tap your subject. Ask for a tip with the light bulb. The camera can suggest which way to turn or how to level the horizon. You can take a photo at any time.
+
+Kadr – Photography Guide is a camera app by Artem Leonov for iPhone with iOS 18.0 or later. It is free in the Russian App Store. The app analyzes composition and subject placement. It does not translate text.
+
+The camera interface and shooting tips are now available in more languages. Listen to tips when your iPhone has a voice for the language you choose.
+
+## What are you photographing?
+
+- [Kadr Photo Guide for iPhone](https://artemleonich.github.io/kadr-support/en-CA/)
+- [How to level the horizon on iPhone](https://artemleonich.github.io/kadr-support/en-CA/composition.html)
+- [How to centre a subject](https://artemleonich.github.io/kadr-support/en-CA/subject.html)
+- [How to choose a portrait angle on iPhone](https://artemleonich.github.io/kadr-support/en-CA/portrait.html)
+- [Frequently asked questions](https://artemleonich.github.io/kadr-support/en-CA/#faq)
+- [One scene. Two photos.](https://artemleonich.github.io/kadr-support/en-CA/#guide)
+- [Window light](https://artemleonich.github.io/kadr-support/en-CA/portrait.html#window-light)
+
+## Is Kadr right for you?
+
+- [Kadr support](https://artemleonich.github.io/kadr-support/en-CA/support.html)
+- [How Kadr handles photos](https://artemleonich.github.io/kadr-support/en-CA/privacy.html)
+- [Check details on the App Store](https://apps.apple.com/app/id6850552062)
+- [Language · English (Canada)](https://artemleonich.github.io/kadr-support/en-CA/#languages)
+
+## Markdown
+
+- [How to level the horizon on iPhone](https://artemleonich.github.io/kadr-support/en-CA/composition.md)
+- [How to centre a subject](https://artemleonich.github.io/kadr-support/en-CA/subject.md)
+- [How to choose a portrait angle on iPhone](https://artemleonich.github.io/kadr-support/en-CA/portrait.md)

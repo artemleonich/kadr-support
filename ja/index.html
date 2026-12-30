@@ -57,12 +57,11 @@
 <link href="https://artemleonich.github.io/kadr-support/ur-PK/" hreflang="ur-PK" rel="alternate"/>
 <link href="https://artemleonich.github.io/kadr-support/vi/" hreflang="vi" rel="alternate"/>
 <link href="https://artemleonich.github.io/kadr-support/en-US/" hreflang="x-default" rel="alternate"/>
-
 <link href="../assets/icon.png" rel="icon"/>
 <link href="../kadr.css" rel="stylesheet"/>
 <meta content="index,follow,max-image-preview:large" name="robots"/>
 <meta content="ja_JP" property="og:locale"/>
-<meta content="Kadr · 撮影ガイド" property="og:site_name"/>
+<meta content="Kadr 写真撮影ガイド" property="og:site_name"/>
 <meta content="Kadr · 撮影ガイド · iPhone用" property="og:title"/>
 <meta content="構図のヒント、グリッド、タイマーを備え、端末上でシーンを分析する iPhone 用カメラです。" property="og:description"/>
 <meta content="website" property="og:type"/>
@@ -90,7 +89,7 @@
       "@type": "MobileApplication",
       "@id": "https://artemleonich.github.io/kadr-support/ja/#app",
       "url": "https://artemleonich.github.io/kadr-support/ja/",
-      "name": "Kadr · 撮影ガイド",
+      "name": "Kadr 写真撮影ガイド",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "iOS 18.0+",
       "availableOnDevice": "iPhone",
@@ -100,10 +99,63 @@
       },
       "description": "構図のヒント、グリッド、タイマーを備え、端末上でシーンを分析する iPhone 用カメラです。",
       "image": "https://artemleonich.github.io/kadr-support/assets/icon.png",
-      "downloadUrl": "https://apps.apple.com/app/id6850552062"
+      "downloadUrl": "https://apps.apple.com/app/id6850552062",
+      "softwareVersion": "1.0.2",
+      "inLanguage": [
+        "ar-SA",
+        "bn-BD",
+        "ca",
+        "zh-Hans",
+        "zh-Hant",
+        "hr",
+        "cs",
+        "da",
+        "nl-NL",
+        "en-AU",
+        "en-CA",
+        "en-GB",
+        "en-US",
+        "fi",
+        "fr-FR",
+        "fr-CA",
+        "de-DE",
+        "el",
+        "gu-IN",
+        "he",
+        "hi",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "kn-IN",
+        "ko",
+        "ms",
+        "ml-IN",
+        "mr-IN",
+        "no",
+        "or-IN",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "pa-IN",
+        "ro",
+        "ru",
+        "sk",
+        "sl-SI",
+        "es-MX",
+        "es-ES",
+        "sv",
+        "ta-IN",
+        "te-IN",
+        "th",
+        "tr",
+        "ur-PK",
+        "vi"
+      ]
     }
   ]
 }</script>
+<link href="llms.txt" rel="describedby" type="text/plain"/>
 </head>
 <body>
 <a class="skip" href="#main">本文に移動</a>
@@ -131,13 +183,13 @@
 <div><h3>風景</h3><p>まずスマートフォンの傾きを直し、次に空をどのくらい入れるか決めます。同じ灯台で両方を試してみましょう。</p><a class="under" href="composition.html">水平線を整える →</a></div>
 <div><h3>人物</h3><p>カメラの高さを決め、視線の先に余白を取り、画面の端で何が切れているか確認します。</p><a class="under" href="portrait.html">ポートレートや自撮りを撮る →</a></div>
 <div><h3>物</h3><p>スマートフォンを右に向けると、画面の被写体が左に移動する理由を見てみましょう。</p><a class="under" href="subject.html">点と円を重ねる →</a></div></div></section>
-<section class="wrap faq" id="faq"><h2>よくある質問</h2><div><details><summary>ヒントを表示するには？</summary><p>被写体をタップし、電球のアイコンをタップします。ボタンの表示は 1.0.0 では「アイデア」、1.0.1 では「撮り方は？」です。映像が更新されるまで待ちます。取り消すには「停止」をタップします。好きなタイミングでシャッターを押してください。</p></details><details><summary>グリッドとの違いは？</summary><p>グリッドは無地の背景にも線を表示します。「中央」では、被写体がはっきりしていれば、Kadr がスマートフォンを向ける方向を提案することがあります。すでに中央に収まっていれば、そのまま動かさずに構えます。</p></details><details><summary>自撮りもできますか？</summary><p>はい。前面カメラに切り替え、タイマーを設定します。 <a href="portrait.html#selfie">ポーズと視線の向きを確認</a> してから撮影しましょう。</p></details><details><summary>モデルのダウンロードは必要ですか？</summary><p>いいえ。基本のヒントには iPhone とカメラへのアクセス許可があれば十分です。対応機種では、任意のモデルパッケージを追加すると詳細な分析が可能になります。 <a href="privacy.html#model">仕組みを見る</a>.</p></details><details><summary>「ヒント」が見当たらないのはなぜですか？</summary><p>アプリのバージョンを確認してください。1.0.0 でヒントを見るには「アイデア」をタップします。「ポーズガイド」と「3つの表情」シリーズは <a href="portrait.html#preview">バージョン 1.0.1</a>で追加されました。このページでは両方のバージョンを紹介しています。入手できるバージョンは App Store で確認してください。</p></details></div></section>
+<section class="wrap faq" id="faq"><h2>よくある質問</h2><div><details id="ask"><summary>ヒントを表示するには？</summary><p>被写体をタップし、次に「撮り方は？」と表示された電球のアイコンをタップします。ヒントが表示されるまでお待ちください。「停止」をタップするとリクエストを取り消せます。シャッターを切るタイミングは自分で決められます。</p></details><details><summary>グリッドとの違いは？</summary><p>グリッドは無地の背景にも線を表示します。「中央」では、被写体がはっきりしていれば、Kadr がスマートフォンを向ける方向を提案することがあります。すでに中央に収まっていれば、そのまま動かさずに構えます。</p></details><details><summary>自撮りもできますか？</summary><p>はい。前面カメラに切り替え、タイマーを設定します。 <a href="portrait.html#selfie">ポーズと視線の向きを確認</a> してから撮影しましょう。</p></details><details><summary>モデルのダウンロードは必要ですか？</summary><p>いいえ。基本のヒントには iPhone とカメラへのアクセス許可があれば十分です。対応機種では、任意のモデルパッケージを追加すると詳細な分析が可能になります。 <a href="privacy.html#model">仕組みを見る</a>.</p></details><details id="posing"><summary>ポーズのヒントはどこで見られますか？</summary><p>「ヒント」を開き、「<a href="portrait.html#preview">立ち方と座り方</a>」を選びます。バージョン1.0.0にはこの項目がありません。ご利用にはアプリを1.0.2にアップデートしてください。</p></details></div></section>
 <div class="wrap help"><a class="under" href="support.html">よくある質問 · サポート →</a></div>
 <section class="wrap specs" id="app"><h2>Kadr はどんな撮影に向いている？</h2>
-<div><p><strong>Kadr · 撮影ガイド</strong> · Artem Leonov · iPhone · iOS 18.0+. ロシアの App Store で無料. 構図と被写体の位置を分析するアプリです。テキストの翻訳機能はありません。</p>
+<div><p><strong>Kadr 写真撮影ガイド</strong> · Artem Leonov · iPhone · iOS 18.0+. ロシアの App Store で無料. 構図と被写体の位置を分析するアプリです。テキストの翻訳機能はありません。</p>
 <p>前面・背面カメラを使い分け、音声ヒントやタイマーも設定できます。基本の分析は、オフラインでも iPhone 上で行えます。 <a href="privacy.html">写真の取り扱い</a>.</p>
 <p>Apple は、M1 以降のチップと macOS 15.0 以降を搭載する Mac、および visionOS 2.0 以降を搭載する Apple Vision も記載しています。Kadr は iPhone 向けのアプリです。Mac と Apple Vision でのカメラの動作は未確認です。</p>
-<p class="stamp">情報の確認日 <time datetime="2026-12-30">2026年12月30日</time>. <a href="https://apps.apple.com/app/id6850552062">App Storeで詳細を見る</a>.</p><p class="stamp" id="release-status">バージョン 1.0.0 と 1.0.1 の表示言語はロシア語です。ここでは、ページ下部のメニューにある各言語で 1.0.2 のプレビューをご覧いただけます。このバージョンはまだ App Store で配信されていません。</p></div></section></main>
+<p class="stamp">情報の確認日 <time datetime="2026-12-30">2026年12月30日</time>. <a href="https://apps.apple.com/app/id6850552062">App Storeで詳細を見る</a>.</p><p class="stamp" id="release-status">1.0.2 · <a href="https://apps.apple.com/app/id6850552062">App Store</a> · カメラの画面と撮影のヒントがより多くの言語に対応しました。選択した言語の音声がiPhoneで利用できれば、ヒントを読み上げることもできます。</p></div></section></main>
 <footer class="wrap"><span>© 2026 Artem Leonov</span><a href="./#guide">撮影ガイド</a><a href="./#faq">よくある質問</a><a href="support.html">サポート</a><a href="privacy.html">プライバシー</a><a href="https://apps.apple.com/app/id6850552062">App Store</a><details class="languages" id="languages"><summary aria-describedby="release-status" aria-label="言語 · 日本語">言語 · 日本語</summary><nav aria-label="言語" class="crumbs"><a dir="rtl" href="../ar-SA/" hreflang="ar-SA" lang="ar-SA">العربية</a><a dir="ltr" href="../bn-BD/" hreflang="bn-BD" lang="bn-BD">বাংলা</a><a dir="ltr" href="../ca/" hreflang="ca" lang="ca">Català</a><a dir="ltr" href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a dir="ltr" href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a dir="ltr" href="../hr/" hreflang="hr" lang="hr">Hrvatski</a><a dir="ltr" href="../cs/" hreflang="cs" lang="cs">Čeština</a><a dir="ltr" href="../da/" hreflang="da" lang="da">Dansk</a><a dir="ltr" href="../nl-NL/" hreflang="nl-NL" lang="nl-NL">Nederlands</a><a dir="ltr" href="../en-AU/" hreflang="en-AU" lang="en-AU">English (Australia)</a><a dir="ltr" href="../en-CA/" hreflang="en-CA" lang="en-CA">English (Canada)</a><a dir="ltr" href="../en-GB/" hreflang="en-GB" lang="en-GB">English (UK)</a><a dir="ltr" href="../en-US/" hreflang="en-US" lang="en-US">English (US)</a><a dir="ltr" href="../fi/" hreflang="fi" lang="fi">Suomi</a><a dir="ltr" href="../fr-FR/" hreflang="fr-FR" lang="fr-FR">Français (France)</a><a dir="ltr" href="../fr-CA/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a><a dir="ltr" href="../de-DE/" hreflang="de-DE" lang="de-DE">Deutsch</a><a dir="ltr" href="../el/" hreflang="el" lang="el">Ελληνικά</a><a dir="ltr" href="../gu-IN/" hreflang="gu-IN" lang="gu-IN">ગુજરાતી</a><a dir="rtl" href="../he/" hreflang="he" lang="he">עברית</a><a dir="ltr" href="../hi/" hreflang="hi" lang="hi">हिन्दी</a><a dir="ltr" href="../hu/" hreflang="hu" lang="hu">Magyar</a><a dir="ltr" href="../id/" hreflang="id" lang="id">Bahasa Indonesia</a><a dir="ltr" href="../it/" hreflang="it" lang="it">Italiano</a><a aria-current="page" dir="ltr" href="../ja/" hreflang="ja" lang="ja">日本語</a><a dir="ltr" href="../kn-IN/" hreflang="kn-IN" lang="kn-IN">ಕನ್ನಡ</a><a dir="ltr" href="../ko/" hreflang="ko" lang="ko">한국어</a><a dir="ltr" href="../ms/" hreflang="ms" lang="ms">Bahasa Melayu</a><a dir="ltr" href="../ml-IN/" hreflang="ml-IN" lang="ml-IN">മലയാളം</a><a dir="ltr" href="../mr-IN/" hreflang="mr-IN" lang="mr-IN">मराठी</a><a dir="ltr" href="../no/" hreflang="no" lang="no">Norsk</a><a dir="ltr" href="../or-IN/" hreflang="or-IN" lang="or-IN">ଓଡ଼ିଆ</a><a dir="ltr" href="../pl/" hreflang="pl" lang="pl">Polski</a><a dir="ltr" href="../pt-BR/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a dir="ltr" href="../pt-PT/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a><a dir="ltr" href="../pa-IN/" hreflang="pa-IN" lang="pa-IN">ਪੰਜਾਬੀ</a><a dir="ltr" href="../ro/" hreflang="ro" lang="ro">Română</a><a dir="ltr" href="../" hreflang="ru" lang="ru">Русский</a><a dir="ltr" href="../sk/" hreflang="sk" lang="sk">Slovenčina</a><a dir="ltr" href="../sl-SI/" hreflang="sl-SI" lang="sl-SI">Slovenščina</a><a dir="ltr" href="../es-MX/" hreflang="es-MX" lang="es-MX">Español (México)</a><a dir="ltr" href="../es-ES/" hreflang="es-ES" lang="es-ES">Español (España)</a><a dir="ltr" href="../sv/" hreflang="sv" lang="sv">Svenska</a><a dir="ltr" href="../ta-IN/" hreflang="ta-IN" lang="ta-IN">தமிழ்</a><a dir="ltr" href="../te-IN/" hreflang="te-IN" lang="te-IN">తెలుగు</a><a dir="ltr" href="../th/" hreflang="th" lang="th">ไทย</a><a dir="ltr" href="../tr/" hreflang="tr" lang="tr">Türkçe</a><a dir="rtl" href="../ur-PK/" hreflang="ur-PK" lang="ur-PK">اردو</a><a dir="ltr" href="../vi/" hreflang="vi" lang="vi">Tiếng Việt</a></nav></details></footer>
 </body>
 </html>

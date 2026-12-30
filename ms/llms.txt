@@ -1,11 +1,34 @@
-# Kadr · Panduan foto
+# Kadr – Panduan Fotografi
 
 > Kamera iPhone dengan petua komposisi, grid, pemasa dan analisis pemandangan pada peranti.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/ms/)
-- [Luruskan ufuk](https://artemleonich.github.io/kadr-support/ms/composition.html)
-- [Sejajarkan titik dan gelang](https://artemleonich.github.io/kadr-support/ms/subject.html)
-- [Ambil potret atau swafoto](https://artemleonich.github.io/kadr-support/ms/portrait.html)
-- [Sokongan](https://artemleonich.github.io/kadr-support/ms/support.html)
-- [Privasi](https://artemleonich.github.io/kadr-support/ms/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Ketik subjek dan kemudian ikon mentol untuk meminta petua. Kamera boleh mencadangkan arah untuk memusingkan telefon atau cara meluruskan ufuk. Ambil foto pada bila-bila masa.
+
+Kadr – Panduan Fotografi · Artem Leonov · iPhone · iOS 18.0+. Percuma di App Store Rusia. Apl menganalisis komposisi dan kedudukan subjek. Apl tidak menterjemah teks.
+
+Antara muka kamera dan tip fotografi kini tersedia dalam lebih banyak bahasa. Anda boleh mendengar tip jika iPhone mempunyai suara untuk bahasa pilihan anda.
+
+## Apa yang anda rakam?
+
+- [Kadr · Panduan foto untuk iPhone](https://artemleonich.github.io/kadr-support/ms/)
+- [Cara meratakan ufuk pada iPhone](https://artemleonich.github.io/kadr-support/ms/composition.html)
+- [Cara meletakkan subjek di tengah bingkai](https://artemleonich.github.io/kadr-support/ms/subject.html)
+- [Cara memilih sudut potret pada iPhone](https://artemleonich.github.io/kadr-support/ms/portrait.html)
+- [Soalan lazim](https://artemleonich.github.io/kadr-support/ms/#faq)
+- [Satu suasana. Dua foto.](https://artemleonich.github.io/kadr-support/ms/#guide)
+- [Cahaya dari tingkap](https://artemleonich.github.io/kadr-support/ms/portrait.html#window-light)
+
+## Adakah Kadr sesuai untuk anda?
+
+- [Kadr · Sokongan](https://artemleonich.github.io/kadr-support/ms/support.html)
+- [Cara Kadr memproses foto](https://artemleonich.github.io/kadr-support/ms/privacy.html)
+- [Lihat butiran dalam App Store](https://apps.apple.com/app/id6850552062)
+- [Bahasa · Bahasa Melayu](https://artemleonich.github.io/kadr-support/ms/#languages)
+
+## Markdown
+
+- [Cara meratakan ufuk pada iPhone](https://artemleonich.github.io/kadr-support/ms/composition.md)
+- [Cara meletakkan subjek di tengah bingkai](https://artemleonich.github.io/kadr-support/ms/subject.md)
+- [Cara memilih sudut potret pada iPhone](https://artemleonich.github.io/kadr-support/ms/portrait.md)

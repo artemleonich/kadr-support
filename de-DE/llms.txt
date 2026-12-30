@@ -1,11 +1,34 @@
-# Kadr · Fotoleitfaden
+# Kadr – Fotoguide
 
 > Eine iPhone-Kamera mit Tipps zum Bildaufbau, Raster, Selbstauslöser und Szenenanalyse auf dem Gerät.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/de-DE/)
-- [Horizont ausrichten](https://artemleonich.github.io/kadr-support/de-DE/composition.html)
-- [Punkt und Ring zur Deckung bringen](https://artemleonich.github.io/kadr-support/de-DE/subject.html)
-- [Porträt oder Selfie aufnehmen](https://artemleonich.github.io/kadr-support/de-DE/portrait.html)
-- [Support](https://artemleonich.github.io/kadr-support/de-DE/support.html)
-- [Datenschutz](https://artemleonich.github.io/kadr-support/de-DE/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+Tippe auf dein Motiv und dann auf die Glühbirne. Die Kamera kann dir zeigen, wohin du das iPhone drehen oder wie du den Horizont ausrichten kannst. Du kannst jederzeit auslösen.
+
+Kadr – Fotoguide · Artem Leonov · iPhone · iOS 18.0+. Kostenlos im russischen App Store. Die App analysiert den Bildaufbau und die Position des Motivs. Sie übersetzt keine Texte.
+
+Oberfläche und Fototipps gibt es jetzt in weiteren Sprachen. Wenn auf deinem iPhone eine Stimme für die gewählte Sprache verfügbar ist, kannst du dir die Tipps vorlesen lassen.
+
+## Was fotografierst du?
+
+- [Kadr · Fotoleitfaden für das iPhone](https://artemleonich.github.io/kadr-support/de-DE/)
+- [So richtest du den Horizont auf dem iPhone aus](https://artemleonich.github.io/kadr-support/de-DE/composition.html)
+- [So rückst du das Motiv in die Bildmitte](https://artemleonich.github.io/kadr-support/de-DE/subject.html)
+- [So wählst du den Blickwinkel für ein Porträt auf dem iPhone](https://artemleonich.github.io/kadr-support/de-DE/portrait.html)
+- [Häufige Fragen](https://artemleonich.github.io/kadr-support/de-DE/#faq)
+- [Eine Szene. Zwei Fotos.](https://artemleonich.github.io/kadr-support/de-DE/#guide)
+- [Fensterlicht](https://artemleonich.github.io/kadr-support/de-DE/portrait.html#window-light)
+
+## Passt Kadr zu dir?
+
+- [Kadr · Support](https://artemleonich.github.io/kadr-support/de-DE/support.html)
+- [Wie Kadr Fotos verarbeitet](https://artemleonich.github.io/kadr-support/de-DE/privacy.html)
+- [Details im App Store ansehen](https://apps.apple.com/app/id6850552062)
+- [Sprache · Deutsch](https://artemleonich.github.io/kadr-support/de-DE/#languages)
+
+## Markdown
+
+- [So richtest du den Horizont auf dem iPhone aus](https://artemleonich.github.io/kadr-support/de-DE/composition.md)
+- [So rückst du das Motiv in die Bildmitte](https://artemleonich.github.io/kadr-support/de-DE/subject.md)
+- [So wählst du den Blickwinkel für ein Porträt auf dem iPhone](https://artemleonich.github.io/kadr-support/de-DE/portrait.md)

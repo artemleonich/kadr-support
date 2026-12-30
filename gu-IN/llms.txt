@@ -1,11 +1,34 @@
-# Kadr · ફોટોગ્રાફી માર્ગદર્શિકા
+# Kadr – ફોટોગ્રાફી માર્ગદર્શિકા
 
 > ફોટાની રચના માટે સૂચનો, ગ્રિડ, ટાઇમર અને ડિવાઇસ પર દૃશ્યના વિશ્લેષણ સાથેનો iPhone કૅમેરા.
 
-- [Kadr](https://artemleonich.github.io/kadr-support/gu-IN/)
-- [ક્ષિતિજ સીધી કરો](https://artemleonich.github.io/kadr-support/gu-IN/composition.html)
-- [બિંદુ અને વર્તુળ મેળવો](https://artemleonich.github.io/kadr-support/gu-IN/subject.html)
-- [પોર્ટ્રેટ અથવા સેલ્ફી લો](https://artemleonich.github.io/kadr-support/gu-IN/portrait.html)
-- [સહાય](https://artemleonich.github.io/kadr-support/gu-IN/support.html)
-- [ગોપનીયતા](https://artemleonich.github.io/kadr-support/gu-IN/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+વિષય પર ટૅપ કરો અને સૂચન માટે બલ્બ પર ટૅપ કરો. કૅમેરા ફોન કઈ તરફ ફેરવવો અથવા ક્ષિતિજ કેવી રીતે સીધી કરવી તે સૂચવી શકે છે. ગમે ત્યારે ફોટો લો.
+
+Kadr – ફોટોગ્રાફી માર્ગદર્શિકા · Artem Leonov · iPhone · iOS 18.0+. રશિયાના App Store પર મફત. ઍપ ફોટાની રચના અને વિષયના સ્થાનનું વિશ્લેષણ કરે છે. તે લખાણનો અનુવાદ કરતી નથી.
+
+કૅમેરાનાં મેનૂ અને ફોટો પાડવા માટેનાં સૂચનો હવે વધુ ભાષાઓમાં ઉપલબ્ધ છે. iPhone પર પસંદ કરેલી ભાષાનો અવાજ ઉપલબ્ધ હોય તો સૂચનો સાંભળી શકો છો.
+
+## શેનો ફોટો લઈ રહ્યા છો?
+
+- [Kadr · ફોટોગ્રાફી માર્ગદર્શિકા iPhone માટે](https://artemleonich.github.io/kadr-support/gu-IN/)
+- [iPhone પર ક્ષિતિજ સીધી કેવી રીતે રાખવી](https://artemleonich.github.io/kadr-support/gu-IN/composition.html)
+- [વિષયને ફ્રેમની મધ્યમાં કેવી રીતે રાખવો](https://artemleonich.github.io/kadr-support/gu-IN/subject.html)
+- [iPhone પર પોર્ટ્રેટ માટે યોગ્ય ખૂણો કેવી રીતે પસંદ કરવો](https://artemleonich.github.io/kadr-support/gu-IN/portrait.html)
+- [વારંવાર પૂછાતા પ્રશ્નો](https://artemleonich.github.io/kadr-support/gu-IN/#faq)
+- [એક દૃશ્ય. બે ફોટા.](https://artemleonich.github.io/kadr-support/gu-IN/#guide)
+- [બારીમાંથી આવતો પ્રકાશ](https://artemleonich.github.io/kadr-support/gu-IN/portrait.html#window-light)
+
+## શું Kadr તમારા માટે યોગ્ય છે?
+
+- [Kadr · સહાય](https://artemleonich.github.io/kadr-support/gu-IN/support.html)
+- [Kadr ફોટા પર કેવી રીતે પ્રક્રિયા કરે છે](https://artemleonich.github.io/kadr-support/gu-IN/privacy.html)
+- [App Storeમાં વિગતો જુઓ](https://apps.apple.com/app/id6850552062)
+- [ભાષા · ગુજરાતી](https://artemleonich.github.io/kadr-support/gu-IN/#languages)
+
+## Markdown
+
+- [iPhone પર ક્ષિતિજ સીધી કેવી રીતે રાખવી](https://artemleonich.github.io/kadr-support/gu-IN/composition.md)
+- [વિષયને ફ્રેમની મધ્યમાં કેવી રીતે રાખવો](https://artemleonich.github.io/kadr-support/gu-IN/subject.md)
+- [iPhone પર પોર્ટ્રેટ માટે યોગ્ય ખૂણો કેવી રીતે પસંદ કરવો](https://artemleonich.github.io/kadr-support/gu-IN/portrait.md)

@@ -1,11 +1,34 @@
-# Kadr · 撮影ガイド
+# Kadr 写真撮影ガイド
 
 > 構図のヒント、グリッド、タイマーを備え、端末上でシーンを分析する iPhone 用カメラです。
 
-- [Kadr](https://artemleonich.github.io/kadr-support/ja/)
-- [水平線を整える](https://artemleonich.github.io/kadr-support/ja/composition.html)
-- [点と円を重ねる](https://artemleonich.github.io/kadr-support/ja/subject.html)
-- [ポートレートや自撮りを撮る](https://artemleonich.github.io/kadr-support/ja/portrait.html)
-- [サポート](https://artemleonich.github.io/kadr-support/ja/support.html)
-- [プライバシー](https://artemleonich.github.io/kadr-support/ja/privacy.html)
-- [App Store](https://apps.apple.com/app/id6850552062)
+Artem Leonov · iPhone · iOS 18.0+ · 1.0.2
+
+被写体をタップし、電球のアイコンをタップしてヒントを表示します。カメラがスマートフォンを向ける方向や水平線の整え方を提案することがあります。いつでも撮影できます。
+
+Kadr 写真撮影ガイド · Artem Leonov · iPhone · iOS 18.0+. ロシアの App Store で無料. 構図と被写体の位置を分析するアプリです。テキストの翻訳機能はありません。
+
+カメラの画面と撮影のヒントがより多くの言語に対応しました。選択した言語の音声がiPhoneで利用できれば、ヒントを読み上げることもできます。
+
+## 何を撮りますか？
+
+- [Kadr · 撮影ガイド iPhone用](https://artemleonich.github.io/kadr-support/ja/)
+- [iPhoneで水平線をまっすぐに撮る方法](https://artemleonich.github.io/kadr-support/ja/composition.html)
+- [被写体を中央に配置する方法](https://artemleonich.github.io/kadr-support/ja/subject.html)
+- [iPhoneでポートレート撮影のアングルを選ぶ方法](https://artemleonich.github.io/kadr-support/ja/portrait.html)
+- [よくある質問](https://artemleonich.github.io/kadr-support/ja/#faq)
+- [同じ場面で、 写真を2枚。](https://artemleonich.github.io/kadr-support/ja/#guide)
+- [窓からの光](https://artemleonich.github.io/kadr-support/ja/portrait.html#window-light)
+
+## Kadr はどんな撮影に向いている？
+
+- [Kadr · サポート](https://artemleonich.github.io/kadr-support/ja/support.html)
+- [Kadrでの写真の処理方法](https://artemleonich.github.io/kadr-support/ja/privacy.html)
+- [App Storeで詳細を見る](https://apps.apple.com/app/id6850552062)
+- [言語 · 日本語](https://artemleonich.github.io/kadr-support/ja/#languages)
+
+## Markdown
+
+- [iPhoneで水平線をまっすぐに撮る方法](https://artemleonich.github.io/kadr-support/ja/composition.md)
+- [被写体を中央に配置する方法](https://artemleonich.github.io/kadr-support/ja/subject.md)
+- [iPhoneでポートレート撮影のアングルを選ぶ方法](https://artemleonich.github.io/kadr-support/ja/portrait.md)
