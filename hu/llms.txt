@@ -1,0 +1,11 @@
+# Kadr · Fotózási útmutató
+
+> iPhone-kamera kompozíciós tippekkel, ráccsal, önkioldóval és helyben végzett jelenetelemzéssel.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/hu/)
+- [Igazítsd vízszintesre a horizontot](https://artemleonich.github.io/kadr-support/hu/composition.html)
+- [Illeszd össze a pontot és a gyűrűt](https://artemleonich.github.io/kadr-support/hu/subject.html)
+- [Készíts portrét vagy szelfit](https://artemleonich.github.io/kadr-support/hu/portrait.html)
+- [Támogatás](https://artemleonich.github.io/kadr-support/hu/support.html)
+- [Adatvédelem](https://artemleonich.github.io/kadr-support/hu/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

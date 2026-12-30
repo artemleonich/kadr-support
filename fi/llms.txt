@@ -1,0 +1,11 @@
+# Kadr · Kuvausopas
+
+> iPhone-kamera, jossa on sommitteluvinkit, ruudukko, ajastin ja näkymän analyysi laitteessa.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/fi/)
+- [Suorista horisontti](https://artemleonich.github.io/kadr-support/fi/composition.html)
+- [Kohdista piste ja rengas](https://artemleonich.github.io/kadr-support/fi/subject.html)
+- [Ota muotokuva tai selfie](https://artemleonich.github.io/kadr-support/fi/portrait.html)
+- [Tuki](https://artemleonich.github.io/kadr-support/fi/support.html)
+- [Tietosuoja](https://artemleonich.github.io/kadr-support/fi/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

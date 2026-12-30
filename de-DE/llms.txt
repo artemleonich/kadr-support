@@ -1,0 +1,11 @@
+# Kadr · Fotoleitfaden
+
+> Eine iPhone-Kamera mit Tipps zum Bildaufbau, Raster, Selbstauslöser und Szenenanalyse auf dem Gerät.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/de-DE/)
+- [Horizont ausrichten](https://artemleonich.github.io/kadr-support/de-DE/composition.html)
+- [Punkt und Ring zur Deckung bringen](https://artemleonich.github.io/kadr-support/de-DE/subject.html)
+- [Porträt oder Selfie aufnehmen](https://artemleonich.github.io/kadr-support/de-DE/portrait.html)
+- [Support](https://artemleonich.github.io/kadr-support/de-DE/support.html)
+- [Datenschutz](https://artemleonich.github.io/kadr-support/de-DE/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

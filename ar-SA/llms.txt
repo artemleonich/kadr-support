@@ -1,0 +1,11 @@
+# Kadr · دليل التصوير
+
+> كاميرا iPhone بنصائح للتكوين وشبكة ومؤقت وتحليل للمشهد على الجهاز.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/ar-SA/)
+- [سوِّ خط الأفق](https://artemleonich.github.io/kadr-support/ar-SA/composition.html)
+- [طابق النقطة مع الحلقة](https://artemleonich.github.io/kadr-support/ar-SA/subject.html)
+- [التقط صورة شخصية أو سيلفي](https://artemleonich.github.io/kadr-support/ar-SA/portrait.html)
+- [الدعم](https://artemleonich.github.io/kadr-support/ar-SA/support.html)
+- [الخصوصية](https://artemleonich.github.io/kadr-support/ar-SA/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

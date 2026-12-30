@@ -1,0 +1,11 @@
+# Kadr · ફોટોગ્રાફી માર્ગદર્શિકા
+
+> ફોટાની રચના માટે સૂચનો, ગ્રિડ, ટાઇમર અને ડિવાઇસ પર દૃશ્યના વિશ્લેષણ સાથેનો iPhone કૅમેરા.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/gu-IN/)
+- [ક્ષિતિજ સીધી કરો](https://artemleonich.github.io/kadr-support/gu-IN/composition.html)
+- [બિંદુ અને વર્તુળ મેળવો](https://artemleonich.github.io/kadr-support/gu-IN/subject.html)
+- [પોર્ટ્રેટ અથવા સેલ્ફી લો](https://artemleonich.github.io/kadr-support/gu-IN/portrait.html)
+- [સહાય](https://artemleonich.github.io/kadr-support/gu-IN/support.html)
+- [ગોપનીયતા](https://artemleonich.github.io/kadr-support/gu-IN/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

@@ -1,0 +1,11 @@
+# Kadr · Οδηγός φωτογραφίας
+
+> Κάμερα για iPhone με συμβουλές σύνθεσης, πλέγμα, χρονοδιακόπτη και ανάλυση σκηνής στη συσκευή.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/el/)
+- [Ισιώστε τον ορίζοντα](https://artemleonich.github.io/kadr-support/el/composition.html)
+- [Βάλτε την τελεία στο κέντρο του κύκλου](https://artemleonich.github.io/kadr-support/el/subject.html)
+- [Τραβήξτε πορτρέτο ή selfie](https://artemleonich.github.io/kadr-support/el/portrait.html)
+- [Υποστήριξη](https://artemleonich.github.io/kadr-support/el/support.html)
+- [Απόρρητο](https://artemleonich.github.io/kadr-support/el/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

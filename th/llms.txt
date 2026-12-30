@@ -1,0 +1,11 @@
+# Kadr · คู่มือถ่ายภาพ
+
+> กล้องสำหรับ iPhone พร้อมคำแนะนำการจัดองค์ประกอบภาพ เส้นตาราง ตัวตั้งเวลา และการวิเคราะห์ฉากบนอุปกรณ์
+
+- [Kadr](https://artemleonich.github.io/kadr-support/th/)
+- [ปรับเส้นขอบฟ้าให้ตรง](https://artemleonich.github.io/kadr-support/th/composition.html)
+- [จัดจุดให้ตรงกับวงแหวน](https://artemleonich.github.io/kadr-support/th/subject.html)
+- [ถ่ายภาพบุคคลหรือเซลฟี่](https://artemleonich.github.io/kadr-support/th/portrait.html)
+- [ช่วยเหลือ](https://artemleonich.github.io/kadr-support/th/support.html)
+- [ความเป็นส่วนตัว](https://artemleonich.github.io/kadr-support/th/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

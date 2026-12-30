@@ -1,0 +1,11 @@
+# Kadr Photo Guide
+
+> An iPhone camera with composition tips, a grid, a timer and on-device scene analysis.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/en-CA/)
+- [Horizon and composition](https://artemleonich.github.io/kadr-support/en-CA/composition.html)
+- [Centre a subject](https://artemleonich.github.io/kadr-support/en-CA/subject.html)
+- [Portraits and selfies](https://artemleonich.github.io/kadr-support/en-CA/portrait.html)
+- [Support](https://artemleonich.github.io/kadr-support/en-CA/support.html)
+- [Privacy](https://artemleonich.github.io/kadr-support/en-CA/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

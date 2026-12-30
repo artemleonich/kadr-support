@@ -1,0 +1,11 @@
+# Kadr · Fotoguide
+
+> Kamera for iPhone med komposisjonstips, rutenett, selvutløser og sceneanalyse på enheten.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/no/)
+- [Rett opp horisonten](https://artemleonich.github.io/kadr-support/no/composition.html)
+- [Få prikken og ringen til å møtes](https://artemleonich.github.io/kadr-support/no/subject.html)
+- [Ta et portrett eller en selfie](https://artemleonich.github.io/kadr-support/no/portrait.html)
+- [Støtte](https://artemleonich.github.io/kadr-support/no/support.html)
+- [Personvern](https://artemleonich.github.io/kadr-support/no/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

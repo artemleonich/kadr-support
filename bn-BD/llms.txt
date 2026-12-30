@@ -1,0 +1,11 @@
+# Kadr · ছবি তোলার গাইড
+
+> ছবির বিন্যাসের পরামর্শ, গ্রিড, টাইমার ও ডিভাইসে দৃশ্য বিশ্লেষণসহ iPhone ক্যামেরা।
+
+- [Kadr](https://artemleonich.github.io/kadr-support/bn-BD/)
+- [দিগন্ত সোজা করুন](https://artemleonich.github.io/kadr-support/bn-BD/composition.html)
+- [বিন্দু ও বৃত্ত মেলান](https://artemleonich.github.io/kadr-support/bn-BD/subject.html)
+- [পোর্ট্রেট বা সেলফি তুলুন](https://artemleonich.github.io/kadr-support/bn-BD/portrait.html)
+- [সহায়তা](https://artemleonich.github.io/kadr-support/bn-BD/support.html)
+- [গোপনীয়তা](https://artemleonich.github.io/kadr-support/bn-BD/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

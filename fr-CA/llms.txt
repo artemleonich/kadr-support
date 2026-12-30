@@ -1,0 +1,11 @@
+# Kadr · Guide photo
+
+> Appareil photo pour iPhone avec conseils de composition, grille, retardateur et analyse de la scène sur l’appareil.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/fr-CA/)
+- [Redressez l’horizon](https://artemleonich.github.io/kadr-support/fr-CA/composition.html)
+- [Superposez le point et le cercle](https://artemleonich.github.io/kadr-support/fr-CA/subject.html)
+- [Prenez un portrait ou un selfie](https://artemleonich.github.io/kadr-support/fr-CA/portrait.html)
+- [Assistance](https://artemleonich.github.io/kadr-support/fr-CA/support.html)
+- [Confidentialité](https://artemleonich.github.io/kadr-support/fr-CA/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

@@ -1,0 +1,11 @@
+# Kadr · Vodič za fotografiranje
+
+> Kamera za iPhone sa savjetima o kompoziciji, mrežom, samookidačem i analizom scene na uređaju.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/hr/)
+- [Izravnajte horizont](https://artemleonich.github.io/kadr-support/hr/composition.html)
+- [Poravnajte točku i prsten](https://artemleonich.github.io/kadr-support/hr/subject.html)
+- [Snimite portret ili selfie](https://artemleonich.github.io/kadr-support/hr/portrait.html)
+- [Podrška](https://artemleonich.github.io/kadr-support/hr/support.html)
+- [Privatnost](https://artemleonich.github.io/kadr-support/hr/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

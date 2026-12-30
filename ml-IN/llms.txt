@@ -1,0 +1,11 @@
+# Kadr · ഫോട്ടോ ഗൈഡ്
+
+> ചിത്രഘടനയ്ക്കുള്ള നിർദേശങ്ങൾ, ഗ്രിഡ്, ടൈമർ, ഉപകരണത്തിൽ തന്നെ ദൃശ്യവിശകലനം എന്നിവയുള്ള iPhone ക്യാമറ.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/ml-IN/)
+- [ചക്രവാളം നേരെയാക്കുക](https://artemleonich.github.io/kadr-support/ml-IN/composition.html)
+- [ബിന്ദുവും വൃത്തവും ചേർക്കുക](https://artemleonich.github.io/kadr-support/ml-IN/subject.html)
+- [പോർട്രെയ്റ്റോ സെൽഫിയോ എടുക്കുക](https://artemleonich.github.io/kadr-support/ml-IN/portrait.html)
+- [സഹായം](https://artemleonich.github.io/kadr-support/ml-IN/support.html)
+- [സ്വകാര്യത](https://artemleonich.github.io/kadr-support/ml-IN/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

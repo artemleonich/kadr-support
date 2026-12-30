@@ -1,0 +1,11 @@
+# Kadr · Fotogids
+
+> Camera voor iPhone met compositietips, raster, zelfontspanner en scèneanalyse op het toestel.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/nl-NL/)
+- [Zet de horizon recht](https://artemleonich.github.io/kadr-support/nl-NL/composition.html)
+- [Breng de stip en de ring samen](https://artemleonich.github.io/kadr-support/nl-NL/subject.html)
+- [Maak een portret of selfie](https://artemleonich.github.io/kadr-support/nl-NL/portrait.html)
+- [Support](https://artemleonich.github.io/kadr-support/nl-NL/support.html)
+- [Privacy](https://artemleonich.github.io/kadr-support/nl-NL/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

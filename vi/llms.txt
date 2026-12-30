@@ -1,0 +1,11 @@
+# Kadr · Hướng dẫn chụp ảnh
+
+> Camera iPhone với gợi ý bố cục, lưới, hẹn giờ và phân tích cảnh trên thiết bị.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/vi/)
+- [Căn thẳng đường chân trời](https://artemleonich.github.io/kadr-support/vi/composition.html)
+- [Căn chấm và vòng tròn](https://artemleonich.github.io/kadr-support/vi/subject.html)
+- [Chụp chân dung hoặc selfie](https://artemleonich.github.io/kadr-support/vi/portrait.html)
+- [Hỗ trợ](https://artemleonich.github.io/kadr-support/vi/support.html)
+- [Quyền riêng tư](https://artemleonich.github.io/kadr-support/vi/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

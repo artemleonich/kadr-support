@@ -1,0 +1,11 @@
+# Kadr · Guia de fotografia
+
+> Càmera per a l’iPhone amb consells de composició, quadrícula, temporitzador i anàlisi de l’escena al dispositiu.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/ca/)
+- [Anivella l’horitzó](https://artemleonich.github.io/kadr-support/ca/composition.html)
+- [Fes coincidir el punt i el cercle](https://artemleonich.github.io/kadr-support/ca/subject.html)
+- [Fes un retrat o una selfie](https://artemleonich.github.io/kadr-support/ca/portrait.html)
+- [Suport](https://artemleonich.github.io/kadr-support/ca/support.html)
+- [Privacitat](https://artemleonich.github.io/kadr-support/ca/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

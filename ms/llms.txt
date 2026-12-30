@@ -1,0 +1,11 @@
+# Kadr · Panduan foto
+
+> Kamera iPhone dengan petua komposisi, grid, pemasa dan analisis pemandangan pada peranti.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/ms/)
+- [Luruskan ufuk](https://artemleonich.github.io/kadr-support/ms/composition.html)
+- [Sejajarkan titik dan gelang](https://artemleonich.github.io/kadr-support/ms/subject.html)
+- [Ambil potret atau swafoto](https://artemleonich.github.io/kadr-support/ms/portrait.html)
+- [Sokongan](https://artemleonich.github.io/kadr-support/ms/support.html)
+- [Privasi](https://artemleonich.github.io/kadr-support/ms/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

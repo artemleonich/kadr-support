@@ -1,0 +1,11 @@
+# Kadr · ಛಾಯಾಗ್ರಹಣ ಮಾರ್ಗದರ್ಶಿ
+
+> ಚಿತ್ರದ ವಿನ್ಯಾಸಕ್ಕೆ ಸಲಹೆಗಳು, ಗ್ರಿಡ್, ಟೈಮರ್ ಮತ್ತು ಸಾಧನದಲ್ಲೇ ದೃಶ್ಯ ವಿಶ್ಲೇಷಣೆ ಇರುವ iPhone ಕ್ಯಾಮೆರಾ.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/kn-IN/)
+- [ದಿಗಂತವನ್ನು ನೇರಗೊಳಿಸಿ](https://artemleonich.github.io/kadr-support/kn-IN/composition.html)
+- [ಚುಕ್ಕೆ ಮತ್ತು ವೃತ್ತವನ್ನು ಹೊಂದಿಸಿ](https://artemleonich.github.io/kadr-support/kn-IN/subject.html)
+- [ಭಾವಚಿತ್ರ ಅಥವಾ ಸೆಲ್ಫಿ ತೆಗೆಯಿರಿ](https://artemleonich.github.io/kadr-support/kn-IN/portrait.html)
+- [ಸಹಾಯ](https://artemleonich.github.io/kadr-support/kn-IN/support.html)
+- [ಗೌಪ್ಯತೆ](https://artemleonich.github.io/kadr-support/kn-IN/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

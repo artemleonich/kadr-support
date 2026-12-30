@@ -1,0 +1,11 @@
+# Kadr · فوٹو گائیڈ
+
+> تصویر کی ترتیب کے مشوروں، گرڈ، ٹائمر اور ڈیوائس پر منظر کے تجزیے والا iPhone کیمرا۔
+
+- [Kadr](https://artemleonich.github.io/kadr-support/ur-PK/)
+- [افق سیدھا کریں](https://artemleonich.github.io/kadr-support/ur-PK/composition.html)
+- [نقطہ اور دائرہ ملائیں](https://artemleonich.github.io/kadr-support/ur-PK/subject.html)
+- [پورٹریٹ یا سیلفی لیں](https://artemleonich.github.io/kadr-support/ur-PK/portrait.html)
+- [مدد](https://artemleonich.github.io/kadr-support/ur-PK/support.html)
+- [رازداری](https://artemleonich.github.io/kadr-support/ur-PK/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

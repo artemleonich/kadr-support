@@ -1,0 +1,11 @@
+# Kadr · Fotografski vodnik
+
+> Kamera za iPhone z nasveti za kompozicijo, mrežo, samosprožilcem in analizo prizora v napravi.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/sl-SI/)
+- [Poravnajte obzorje](https://artemleonich.github.io/kadr-support/sl-SI/composition.html)
+- [Prekrijte piko in obroč](https://artemleonich.github.io/kadr-support/sl-SI/subject.html)
+- [Posnemite portret ali selfi](https://artemleonich.github.io/kadr-support/sl-SI/portrait.html)
+- [Podpora](https://artemleonich.github.io/kadr-support/sl-SI/support.html)
+- [Zasebnost](https://artemleonich.github.io/kadr-support/sl-SI/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

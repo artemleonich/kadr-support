@@ -1,0 +1,11 @@
+# Kadr · புகைப்பட வழிகாட்டி
+
+> பட அமைப்புக்கான ஆலோசனைகள், கட்டம், டைமர் மற்றும் சாதனத்திலேயே காட்சிப் பகுப்பாய்வு கொண்ட iPhone கேமரா.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/ta-IN/)
+- [தொடுவானத்தை நேராக்கவும்](https://artemleonich.github.io/kadr-support/ta-IN/composition.html)
+- [புள்ளியையும் வட்டத்தையும் பொருத்தவும்](https://artemleonich.github.io/kadr-support/ta-IN/subject.html)
+- [உருவப்படம் அல்லது செல்ஃபி எடுக்கவும்](https://artemleonich.github.io/kadr-support/ta-IN/portrait.html)
+- [உதவி](https://artemleonich.github.io/kadr-support/ta-IN/support.html)
+- [தனியுரிமை](https://artemleonich.github.io/kadr-support/ta-IN/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

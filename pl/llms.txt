@@ -1,0 +1,11 @@
+# Kadr · Poradnik fotograficzny
+
+> Aparat na iPhone’a ze wskazówkami dotyczącymi kompozycji, siatką, samowyzwalaczem i analizą sceny na urządzeniu.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/pl/)
+- [Wyrównaj horyzont](https://artemleonich.github.io/kadr-support/pl/composition.html)
+- [Nałóż kropkę na okrąg](https://artemleonich.github.io/kadr-support/pl/subject.html)
+- [Zrób portret lub selfie](https://artemleonich.github.io/kadr-support/pl/portrait.html)
+- [Pomoc](https://artemleonich.github.io/kadr-support/pl/support.html)
+- [Prywatność](https://artemleonich.github.io/kadr-support/pl/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

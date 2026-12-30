@@ -1,0 +1,11 @@
+# Kadr · 촬영 가이드
+
+> 구도 팁, 격자, 타이머를 제공하고 기기에서 장면을 분석하는 iPhone 카메라입니다.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/ko/)
+- [수평 맞추기](https://artemleonich.github.io/kadr-support/ko/composition.html)
+- [점과 원 맞추기](https://artemleonich.github.io/kadr-support/ko/subject.html)
+- [인물 사진 또는 셀피 찍기](https://artemleonich.github.io/kadr-support/ko/portrait.html)
+- [지원](https://artemleonich.github.io/kadr-support/ko/support.html)
+- [개인정보 보호](https://artemleonich.github.io/kadr-support/ko/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

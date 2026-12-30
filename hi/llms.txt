@@ -1,0 +1,11 @@
+# Kadr · फ़ोटो गाइड
+
+> फ़ोटो की संरचना के सुझाव, ग्रिड, टाइमर और डिवाइस पर दृश्य के विश्लेषण वाला iPhone कैमरा।
+
+- [Kadr](https://artemleonich.github.io/kadr-support/hi/)
+- [क्षितिज सीधा करें](https://artemleonich.github.io/kadr-support/hi/composition.html)
+- [बिंदु और गोले को मिलाएँ](https://artemleonich.github.io/kadr-support/hi/subject.html)
+- [पोर्ट्रेट या सेल्फ़ी लें](https://artemleonich.github.io/kadr-support/hi/portrait.html)
+- [सहायता](https://artemleonich.github.io/kadr-support/hi/support.html)
+- [गोपनीयता](https://artemleonich.github.io/kadr-support/hi/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

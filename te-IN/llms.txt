@@ -1,0 +1,11 @@
+# Kadr · ఫోటో గైడ్
+
+> ఫోటో కూర్పుకు చిట్కాలు, గ్రిడ్, టైమర్ అలాగే పరికరంలోనే దృశ్య విశ్లేషణ ఉన్న iPhone కెమెరా.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/te-IN/)
+- [క్షితిజాన్ని సరిచేయండి](https://artemleonich.github.io/kadr-support/te-IN/composition.html)
+- [చుక్కను వృత్తంతో కలపండి](https://artemleonich.github.io/kadr-support/te-IN/subject.html)
+- [పోర్ట్రెయిట్ లేదా సెల్ఫీ తీయండి](https://artemleonich.github.io/kadr-support/te-IN/portrait.html)
+- [సహాయం](https://artemleonich.github.io/kadr-support/te-IN/support.html)
+- [గోప్యత](https://artemleonich.github.io/kadr-support/te-IN/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

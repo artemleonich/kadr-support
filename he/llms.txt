@@ -1,0 +1,11 @@
+# Kadr · מדריך לצילום
+
+> מצלמה ל־iPhone עם טיפים לקומפוזיציה, רשת, טיימר וניתוח הסצנה במכשיר.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/he/)
+- [ישרו את קו האופק](https://artemleonich.github.io/kadr-support/he/composition.html)
+- [התאימו את הנקודה לטבעת](https://artemleonich.github.io/kadr-support/he/subject.html)
+- [צלמו דיוקן או סלפי](https://artemleonich.github.io/kadr-support/he/portrait.html)
+- [תמיכה](https://artemleonich.github.io/kadr-support/he/support.html)
+- [פרטיות](https://artemleonich.github.io/kadr-support/he/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

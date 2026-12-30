@@ -1,0 +1,11 @@
+# Kadr · Průvodce focením
+
+> Fotoaparát pro iPhone s tipy ke kompozici, mřížkou, samospouští a analýzou scény v zařízení.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/cs/)
+- [Srovnejte horizont](https://artemleonich.github.io/kadr-support/cs/composition.html)
+- [Zarovnejte tečku a kroužek](https://artemleonich.github.io/kadr-support/cs/subject.html)
+- [Vyfoťte portrét nebo selfie](https://artemleonich.github.io/kadr-support/cs/portrait.html)
+- [Podpora](https://artemleonich.github.io/kadr-support/cs/support.html)
+- [Soukromí](https://artemleonich.github.io/kadr-support/cs/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

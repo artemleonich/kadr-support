@@ -1,13 +1,11 @@
 # Кадр — фотогид
 
-> Камера для iPhone с русским интерфейсом. Основные подсказки рассчитываются на устройстве.
+> Камера для iPhone с подсказками по композиции, сеткой, таймером и локальным анализом кадра.
 
-## Страницы
-
-- [Возможности](https://artemleonich.github.io/kadr-support/)
+- [Кадр](https://artemleonich.github.io/kadr-support/)
 - [Горизонт и композиция](https://artemleonich.github.io/kadr-support/composition.html)
+- [Предмет в центре](https://artemleonich.github.io/kadr-support/subject.html)
 - [Портрет и селфи](https://artemleonich.github.io/kadr-support/portrait.html)
-- [Положение предмета](https://artemleonich.github.io/kadr-support/subject.html)
 - [Поддержка](https://artemleonich.github.io/kadr-support/support.html)
 - [Конфиденциальность](https://artemleonich.github.io/kadr-support/privacy.html)
-- [Карточка App Store](https://apps.apple.com/ru/app/id6850552062)
+- [App Store](https://apps.apple.com/ru/app/id6850552062)

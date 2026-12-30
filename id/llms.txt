@@ -1,0 +1,11 @@
+# Kadr · Panduan foto
+
+> Kamera iPhone dengan saran komposisi, kisi, timer, dan analisis pemandangan di perangkat.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/id/)
+- [Luruskan cakrawala](https://artemleonich.github.io/kadr-support/id/composition.html)
+- [Sejajarkan titik dan cincin](https://artemleonich.github.io/kadr-support/id/subject.html)
+- [Ambil potret atau swafoto](https://artemleonich.github.io/kadr-support/id/portrait.html)
+- [Dukungan](https://artemleonich.github.io/kadr-support/id/support.html)
+- [Privasi](https://artemleonich.github.io/kadr-support/id/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

@@ -1,0 +1,11 @@
+# Kadr · ਫ਼ੋਟੋ ਗਾਈਡ
+
+> ਫ਼ੋਟੋ ਦੀ ਬਣਤਰ ਲਈ ਸੁਝਾਅ, ਗਰਿੱਡ, ਟਾਈਮਰ ਅਤੇ ਡਿਵਾਈਸ ’ਤੇ ਦ੍ਰਿਸ਼ ਦੇ ਵਿਸ਼ਲੇਸ਼ਣ ਵਾਲਾ iPhone ਕੈਮਰਾ।
+
+- [Kadr](https://artemleonich.github.io/kadr-support/pa-IN/)
+- [ਦਿਸਹੱਦਾ ਸਿੱਧਾ ਕਰੋ](https://artemleonich.github.io/kadr-support/pa-IN/composition.html)
+- [ਬਿੰਦੂ ਅਤੇ ਚੱਕਰ ਮਿਲਾਓ](https://artemleonich.github.io/kadr-support/pa-IN/subject.html)
+- [ਪੋਰਟਰੇਟ ਜਾਂ ਸੈਲਫ਼ੀ ਖਿੱਚੋ](https://artemleonich.github.io/kadr-support/pa-IN/portrait.html)
+- [ਮਦਦ](https://artemleonich.github.io/kadr-support/pa-IN/support.html)
+- [ਪਰਦੇਦਾਰੀ](https://artemleonich.github.io/kadr-support/pa-IN/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

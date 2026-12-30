@@ -1,0 +1,11 @@
+# Kadr · 摄影指南
+
+> 这款 iPhone 相机提供构图建议、网格和定时拍摄功能，并在设备上分析场景。
+
+- [Kadr](https://artemleonich.github.io/kadr-support/zh-Hans/)
+- [调平地平线](https://artemleonich.github.io/kadr-support/zh-Hans/composition.html)
+- [对齐圆点和圆环](https://artemleonich.github.io/kadr-support/zh-Hans/subject.html)
+- [拍摄人像或自拍](https://artemleonich.github.io/kadr-support/zh-Hans/portrait.html)
+- [支持](https://artemleonich.github.io/kadr-support/zh-Hans/support.html)
+- [隐私](https://artemleonich.github.io/kadr-support/zh-Hans/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

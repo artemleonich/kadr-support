@@ -1,0 +1,11 @@
+# Kadr · Guida fotografica
+
+> Fotocamera per iPhone con consigli sulla composizione, griglia, timer e analisi della scena sul dispositivo.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/it/)
+- [Raddrizza l’orizzonte](https://artemleonich.github.io/kadr-support/it/composition.html)
+- [Sovrapponi il punto e il cerchio](https://artemleonich.github.io/kadr-support/it/subject.html)
+- [Scatta un ritratto o un selfie](https://artemleonich.github.io/kadr-support/it/portrait.html)
+- [Supporto](https://artemleonich.github.io/kadr-support/it/support.html)
+- [Privacy](https://artemleonich.github.io/kadr-support/it/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

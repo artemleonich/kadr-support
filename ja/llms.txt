@@ -1,0 +1,11 @@
+# Kadr · 撮影ガイド
+
+> 構図のヒント、グリッド、タイマーを備え、端末上でシーンを分析する iPhone 用カメラです。
+
+- [Kadr](https://artemleonich.github.io/kadr-support/ja/)
+- [水平線を整える](https://artemleonich.github.io/kadr-support/ja/composition.html)
+- [点と円を重ねる](https://artemleonich.github.io/kadr-support/ja/subject.html)
+- [ポートレートや自撮りを撮る](https://artemleonich.github.io/kadr-support/ja/portrait.html)
+- [サポート](https://artemleonich.github.io/kadr-support/ja/support.html)
+- [プライバシー](https://artemleonich.github.io/kadr-support/ja/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

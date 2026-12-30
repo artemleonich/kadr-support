@@ -1,0 +1,11 @@
+# Kadr · छायाचित्रण मार्गदर्शक
+
+> फोटोच्या रचनेसाठी सूचना, ग्रिड, टाइमर आणि डिव्हाइसवर दृश्याचे विश्लेषण असलेला iPhone कॅमेरा.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/mr-IN/)
+- [क्षितिज सरळ करा](https://artemleonich.github.io/kadr-support/mr-IN/composition.html)
+- [बिंदू आणि वर्तुळ जुळवा](https://artemleonich.github.io/kadr-support/mr-IN/subject.html)
+- [पोर्ट्रेट किंवा सेल्फी घ्या](https://artemleonich.github.io/kadr-support/mr-IN/portrait.html)
+- [मदत](https://artemleonich.github.io/kadr-support/mr-IN/support.html)
+- [गोपनीयता](https://artemleonich.github.io/kadr-support/mr-IN/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)

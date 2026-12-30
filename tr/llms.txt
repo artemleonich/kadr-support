@@ -1,0 +1,11 @@
+# Kadr · Fotoğraf rehberi
+
+> Kompozisyon ipuçları, ızgara, zamanlayıcı ve cihazda sahne analizi sunan iPhone kamerası.
+
+- [Kadr](https://artemleonich.github.io/kadr-support/tr/)
+- [Ufku düzleştirin](https://artemleonich.github.io/kadr-support/tr/composition.html)
+- [Nokta ve halkayı hizalayın](https://artemleonich.github.io/kadr-support/tr/subject.html)
+- [Portre veya selfie çekin](https://artemleonich.github.io/kadr-support/tr/portrait.html)
+- [Destek](https://artemleonich.github.io/kadr-support/tr/support.html)
+- [Gizlilik](https://artemleonich.github.io/kadr-support/tr/privacy.html)
+- [App Store](https://apps.apple.com/app/id6850552062)
